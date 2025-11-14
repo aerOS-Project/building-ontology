@@ -1,0 +1,409 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix carml: <http://carml.taxonic.com/carml/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix seas: <https://w3id.org/seas/> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix ex: <urn:Pilot5:TriplesMap:> .
+
+##################################
+### START Storey ###
+
+ex:Storey a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Storey:{floor_id}" ;
+    rr:class bot:Storey ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "floor_id" ;
+    ] ;
+  ] ;
+.
+
+### END Storey ###
+##################################
+
+##################################
+### START Room ###
+
+ex:Room a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}" ;
+    rr:class seas:Room ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "room_id" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isLocatedInStorey ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Storey:{floor_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room ###
+##################################
+
+##################################
+### START Zone ###
+
+ex:Zone a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:Zone:{zone_no}" ;
+    rr:class bot:Zone ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "zone_no" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:isContainedInRoom ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Zone ###
+##################################
+
+##################################
+### START Device ###
+
+ex:Device a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Device:{device_id}" ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rdf:type ;
+    rr:objectMap [
+      rr:template "https://w3id.org/aerOS/building#{device_type}" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "device_id" ;
+    ] ;
+  ] ;
+
+  # Workaround for representing placement due to current limitations in RML
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:roomPlacement ;
+    rr:objectMap [
+      rml:reference "placement" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:isContainedInZone ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:Zone:{zone_no}" ;
+    ] ;
+  ] ;
+.
+### END Device ###
+##################################
+
+##################################
+### START Room Energy Property of Interest ###
+
+ex:RoomEnergy a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomEnergy ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Energy Property of Interest ###
+##################################
+
+##################################
+### START Room Energy Observation ###
+
+ex:RoomEnergyObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Energy Observation ###
+###################################
+
+##################################
+### START Room Energy Observation Property Value ###
+
+ex:RoomEnergyObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "energy" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:KiloW-HR ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy";
+    ] ;
+  ] ;
+.
+
+### END Room Energy Observation Property Value ###
+###################################
+
+##################################
+### START Room Power Property of Interest ###
+
+ex:RoomPower a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPower" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomPower ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Power Property of Interest ###
+##################################
+
+##################################
+### START Room Power Observation ###
+
+ex:RoomPowerObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPower:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPower:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPower" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Power Observation ###
+##################################
+
+##################################
+### START Room Power Observation Property Value ###
+
+ex:RoomPowerObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPower:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "power" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:W ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPower";
+    ] ;
+  ] ;
+.
+
+### END Room Power Observation Property Value ###
+###################################

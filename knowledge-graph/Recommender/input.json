@@ -1,0 +1,8 @@
+{
+  "employee_id": "A1020001",
+  "recommendations": {
+      "desk_option_a": "R105_01",
+      "desk_option_b": "R108_05",
+      "desk_option_c": "R204_02"
+  }
+}

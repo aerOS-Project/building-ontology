@@ -1,0 +1,44 @@
+<urn:Pilot5:Room:R105:RoomEnergy:OptimalCalculation:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomEnergy>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/W>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomTemperature:OptimalCalculation:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/DEG_C>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomHumidity> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHumidity> .
+
+<urn:Pilot5:Room:R105:RoomPM2.5> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPM2.5>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomPM2.5:OptimalCalculation:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/MicroGM-PER-M3>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPM2.5>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomHumidity:OptimalCalculation:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PERCENT_RH>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomEnergy> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomEnergy>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomCO:OptimalCalculation:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "22.2";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomCO>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM> .
+
+<urn:Pilot5:Room:R105:RoomCO> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomCO> .
+
+<urn:Pilot5:Room:R105:RoomTemperature> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomTemperature>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .

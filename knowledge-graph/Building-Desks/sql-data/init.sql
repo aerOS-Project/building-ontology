@@ -1,0 +1,33 @@
+CREATE DATABASE IF NOT EXISTS pilot5;
+
+USE pilot5;
+
+CREATE TABLE DESKS (
+    Id VARCHAR(45) NOT NULL PRIMARY KEY,
+    Is_Available BOOLEAN NOT NULL
+);
+
+INSERT INTO DESKS (Id, Is_Available) VALUES
+    ('R105_01', TRUE),
+    ('R105_02', TRUE),
+    ('R105_06', FALSE),
+    ('R106_01', FALSE),
+    ('R108_07', TRUE),
+    ('R204_02', FALSE),
+    ('R209_01', TRUE),
+    ('R303_12', TRUE),
+    ('R512_05', FALSE);
+
+CREATE TABLE EMPLOYEES_PREFERENCES (
+    Id VARCHAR(45) NOT NULL PRIMARY KEY,
+    DeskPref_A VARCHAR (45) NULL,
+    DeskPref_B VARCHAR (45) NULL,
+    DeskPref_C VARCHAR (45) NULL,
+	Presence BOOLEAN NOT NULL,
+	Rec_System_Rating SMALLINT CHECK (Rec_System_Rating BETWEEN 0 AND 10)
+);
+
+INSERT INTO EMPLOYEES_PREFERENCES (Id, DeskPref_A, DeskPref_B, DeskPref_C, Presence, Rec_System_Rating) VALUES
+    ('A1020001', 'R105_01', 'R108_07', 'R204_02', TRUE, 5),
+    ('A1020002', 'R105_06', 'R303_12', 'R105_01', FALSE, 9),
+    ('B2030001', 'R204_02', 'R512_05', 'R303_12', FALSE, 2);

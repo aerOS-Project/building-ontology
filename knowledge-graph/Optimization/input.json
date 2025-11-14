@@ -1,0 +1,11 @@
+{
+  "room_id": "R105",
+  "room_volume": 22.2,
+  "datetime": "2023-09-25T07:35:00.126839437Z",
+  "occupancy": 5,
+  "temp_pred_opt": 22.2,
+  "humi_pred_opt": 22.2,
+  "co02_pred_opt": 22.2,
+  "pm25_pred_opt": 22.2,
+  "optim_energy_cons": 22.2
+}

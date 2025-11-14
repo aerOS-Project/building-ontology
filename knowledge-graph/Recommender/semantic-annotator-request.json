@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "name": "Demo channel Recommender",
+    "description": "Demonstrative channel with example mapping.",
+    "tags": ["example tag"],
+    "mapping": {
+      "name": "Demo CARML",
+      "description": "Demonstrative CARML mapping",
+      "tags": ["example tag"],
+      "inputFormat": "JSON",
+      "outputFormat": "N3",
+      "rml": "@prefix rr: <http://www.w3.org/ns/r2rml#> .\n@prefix rml: <http://semweb.mmlab.be/ns/rml#> .\n@prefix ql: <http://semweb.mmlab.be/ns/ql#> .\n@prefix carml: <http://carml.taxonic.com/carml/> .\n@prefix saref: <https://saref.etsi.org/core/> .\n@prefix a4bdg: <https://w3id.org/aerOS/building#> .\n@prefix olo: <http://www.w3.org/ns/org#> .\n@prefix rec: <http://purl.org/ontology/rec/core#> .\n@prefix ex: <urn:Pilot5:Mapping:> .\n\nex:RankedRecommendationEmployee a rr:TriplesMap ;\n  rml:logicalSource [\n    rml:source [\n      a carml:Stream ;\n    ] ;\n    rml:referenceFormulation ql:JSONPath ;\n    rml:iterator \"$\" ;\n  ] ;\n\n  rr:subjectMap [\n    rr:template \"urn:Pilot5:Employee:{employee_id}\" ;\n    rr:class a4bdg:Employee ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate rec:recommendation ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation\" ;\n    ] ;\n  ] ;\n.\n\nex:RankedRecommendation a rr:TriplesMap ;\n  rml:logicalSource [\n    rml:source [\n      a carml:Stream ;\n    ] ;\n    rml:referenceFormulation ql:JSONPath ;\n    rml:iterator \"$\" ;\n  ] ;\n\n  rr:subjectMap [\n    rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation\" ;\n    rr:class rec:Recommendation ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:length ;\n    rr:objectMap [\n      rr:constant \"3\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate rec:recommender ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:RecommendationSystem\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate rec:ranked_recommendation_object ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:1\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate rec:ranked_recommendation_object ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:2\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate rec:ranked_recommendation_object ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:3\" ;\n    ] ;\n  ] ;\n.\n\nex:RankedRecommendationSlot1 a rr:TriplesMap ;\n  rml:logicalSource [\n    rml:source [\n      a carml:Stream ;\n    ] ;\n    rml:referenceFormulation ql:JSONPath ;\n    rml:iterator \"$\" ;\n  ] ;\n\n  rr:subjectMap [\n    rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:1\" ;\n    rr:class olo:Slot ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:index ;\n    rr:objectMap [\n      rr:constant \"1\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:item ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Desk:{recommendations.desk_option_a}\" ;\n      rr:termType rr:IRI ;\n    ] ;\n  ] ;\n.\n\nex:RankedRecommendationSlot2 a rr:TriplesMap ;\n  rml:logicalSource [\n    rml:source [\n      a carml:Stream ;\n    ] ;\n    rml:referenceFormulation ql:JSONPath ;\n    rml:iterator \"$\" ;\n  ] ;\n\n  rr:subjectMap [\n    rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:2\" ;\n    rr:class olo:Slot ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:index ;\n    rr:objectMap [\n      rr:constant \"2\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:item ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Desk:{recommendations.desk_option_b}\" ;\n      rr:termType rr:IRI ;\n    ] ;\n  ] ;\n.\n\nex:RankedRecommendationSlot3 a rr:TriplesMap ;\n  rml:logicalSource [\n    rml:source [\n      a carml:Stream ;\n    ] ;\n    rml:referenceFormulation ql:JSONPath ;\n    rml:iterator \"$\" ;\n  ] ;\n\n  rr:subjectMap [\n    rr:template \"urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:3\" ;\n    rr:class olo:Slot ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:index ;\n    rr:objectMap [\n      rr:constant \"3\" ;\n    ] ;\n  ] ;\n\n  rr:predicateObjectMap [\n    rr:predicate olo:item ;\n    rr:objectMap [\n      rr:template \"urn:Pilot5:Desk:{recommendations.desk_option_c}\" ;\n      rr:termType rr:IRI ;\n    ] ;\n  ] ;\n.\n"
+    }
+  },
+  "settings": {
+    "inputTopicSettings": {
+      "topic": "test/demo/input",
+      "brokerType": "MQTT",
+      "mqttSettings": {
+        "host": "mosquitto",
+        "port": 1883,
+        "protocol": "tcp"
+      }
+    },
+    "outputTopicSettings": {
+      "brokerType": "KAFKA",
+      "topic": "rdf-stream",
+      "kafkaSettings": {
+        "host": "kafka",
+        "port": 29092
+      }
+    }
+  },
+  "status": {
+    "errorTopicEnabled": false,
+    "isStopped": false
+  }
+}

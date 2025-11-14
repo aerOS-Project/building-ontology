@@ -1,0 +1,611 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix carml: <http://carml.taxonic.com/carml/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix seas: <https://w3id.org/seas/> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix ex: <urn:Pilot5:TriplesMap:> .
+
+##################################
+### START Room PM2.5 Property of Interest ###
+
+ex:RoomPM2.5 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomPM2.5 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room PM2.5 Property of Interest ###
+##################################
+
+##################################
+### START Room PM2.5 OptimalCalculation ###
+
+ex:RoomPM2.5OptimalCalculation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:OptimalCalculation" ;
+    rr:class a4bdg:OptimalCalculation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:OptimalCalculation:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:calculates ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5" ;
+    ] ;
+  ] ;
+
+.
+
+### END Room PM2.5 OptimalCalculation ###
+###################################
+
+##################################
+### START Room PM2.5 OptimalCalculation Property Value ###
+
+ex:RoomPM2.5OptimalCalculationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:OptimalCalculation:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "pm25_pred_opt" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:MicroGM-PER-M3 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5";
+    ] ;
+  ] ;
+.
+
+### END Room PM2.5 OptimalCalculation Property Value ###
+###################################
+
+##################################
+### START Room CO Property of Interest ###
+
+ex:RoomCO a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomCO ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room CO Property of Interest ###
+##################################
+
+##################################
+### START Room CO OptimalCalculation ###
+
+ex:RoomCOOptimalCalculation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO:OptimalCalculation" ;
+    rr:class a4bdg:OptimalCalculation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO:OptimalCalculation:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:calculates ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO" ;
+    ] ;
+  ] ;
+
+.
+
+### END Room CO OptimalCalculation ###
+###################################
+
+##################################
+### START Room CO OptimalCalculation Property Value ###
+
+ex:RoomCOOptimalCalculationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO:OptimalCalculation:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "co02_pred_opt" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO";
+    ] ;
+  ] ;
+.
+
+### END Room CO OptimalCalculation Property Value ###
+###################################
+
+##################################
+### START Room Energy Property of Interest ###
+
+ex:RoomEnergy a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomEnergy ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Energy Property of Interest ###
+##################################
+
+##################################
+### START Room Energy OptimalCalculation ###
+
+ex:RoomEnergyOptimalCalculation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:OptimalCalculation" ;
+    rr:class a4bdg:OptimalCalculation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:OptimalCalculation:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:calculates ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy" ;
+    ] ;
+  ] ;
+
+.
+
+### END Room Energy OptimalCalculation ###
+###################################
+
+##################################
+### START Room Energy OptimalCalculation Property Value ###
+
+ex:RoomEnergyOptimalCalculationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy:OptimalCalculation:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "optim_energy_cons" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:W ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomEnergy";
+    ] ;
+  ] ;
+.
+
+### END Room Energy OptimalCalculation Property Value ###
+###################################
+
+##################################
+### START Room Humidity Property of Interest ###
+
+ex:RoomHumidity a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomHumidity ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Property of Interest ###
+##################################
+
+##################################
+### START Room Humidity OptimalCalculation ###
+
+ex:RoomHumidityOptimalCalculation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:OptimalCalculation" ;
+    rr:class a4bdg:OptimalCalculation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:OptimalCalculation:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:calculates ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    ] ;
+  ] ;
+
+.
+
+### END Room Humidity OptimalCalculation ###
+###################################
+
+##################################
+### START Room Humidity OptimalCalculation Property Value ###
+
+ex:RoomHumidityOptimalCalculationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:OptimalCalculation:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "humi_pred_opt" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PERCENT_RH ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity";
+    ] ;
+  ] ;
+.
+
+### END Room Humidity OptimalCalculation Property Value ###
+###################################
+
+##################################
+### START Room Temperature Property of Interest ###
+
+ex:RoomTemperature a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomTemperature ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Property of Interest ###
+##################################
+
+##################################
+### START Room Temperature OptimalCalculation ###
+
+ex:RoomTemperatureOptimalCalculation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:OptimalCalculation" ;
+    rr:class a4bdg:OptimalCalculation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:OptimalCalculation:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:calculates ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    ] ;
+  ] ;
+
+.
+
+### END Room Temperature OptimalCalculation ###
+###################################
+
+##################################
+### START Room Temperature OptimalCalculation Property Value ###
+
+ex:RoomTemperatureOptimalCalculationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:OptimalCalculation:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "temp_pred_opt" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:DEG_C ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature";
+    ] ;
+  ] ;
+.
+
+### END Room Temperature OptimalCalculation Property Value ###
+###################################

@@ -1,0 +1,667 @@
+<https://w3id.org/aerOS/building> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://w3id.org/aerOS/building> <http://www.w3.org/2002/07/owl#versionIRI> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/created> "2025-05-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/creator> "Ignacio Domínguez Martinez-Casanueva" .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/creator> "Lucía Cabanillas Rodríguez" .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/description> "\n                                    Ontology that defines the conceptual model for the Pilot 5 - Smart Building use case\n                                    "@en .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/license> <http://purl.org/NET/rdflicense/APACHE2.0> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/modified> "2025-05-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/source> <https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/title> "aerOS Building ontology" .
+<https://w3id.org/aerOS/building> <http://purl.org/vocab/vann/preferredNamespacePrefix> "a4bdg" .
+<https://w3id.org/aerOS/building> <http://purl.org/vocab/vann/preferredNamespaceUri> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building> <http://www.w3.org/2002/07/owl#versionInfo> "v1.4.0" .
+<https://w3id.org/aerOS/building> <https://w3id.org/mod#createdWith> <https://chowlk.linkeddata.es/> .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/modified
+<http://purl.org/dc/terms/modified> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/source
+<http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/example
+<http://purl.org/vocab/vann/example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://www.w3.org/2002/07/owl#versionInfo
+<http://www.w3.org/2002/07/owl#versionInfo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# https://w3id.org/mod#createdWith
+<https://w3id.org/mod#createdWith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/ontology/olo/core#item
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/2000/01/rdf-schema#domain> <http://purl.org/ontology/olo/core#Slot> .
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/aerOS/building#Desk> .
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/2000/01/rdf-schema#comment> "An item of a slot in an ordered list." .
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/olo/core#> .
+<http://purl.org/ontology/olo/core#item> <http://www.w3.org/2000/01/rdf-schema#label> "item" .
+# 
+# http://purl.org/ontology/olo/core#slot
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/2000/01/rdf-schema#domain> <http://purl.org/ontology/olo/core#OrderedList> .
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.org/ontology/olo/core#Slot> .
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/2000/01/rdf-schema#comment> "A slot in an ordered list." .
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/olo/core#> .
+<http://purl.org/ontology/olo/core#slot> <http://www.w3.org/2000/01/rdf-schema#label> "slot" .
+# 
+# http://purl.org/ontology/rec/core#ranked_recommendation_object
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/2000/01/rdf-schema#domain> <http://purl.org/ontology/rec/core#RankedRecommendation> .
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.org/ontology/olo/core#Slot> .
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/2000/01/rdf-schema#comment> "A ranked recommendation object in a ranked recommendation." .
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/rec/core#> .
+<http://purl.org/ontology/rec/core#ranked_recommendation_object> <http://www.w3.org/2000/01/rdf-schema#label> "ranked recommendation object" .
+# 
+# http://purl.org/ontology/rec/core#recommendation
+<http://purl.org/ontology/rec/core#recommendation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://purl.org/ontology/rec/core#recommendation> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.org/ontology/rec/core#RankedRecommendation> .
+<http://purl.org/ontology/rec/core#recommendation> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a recommendation to someone or something." .
+<http://purl.org/ontology/rec/core#recommendation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/rec/core#> .
+<http://purl.org/ontology/rec/core#recommendation> <http://www.w3.org/2000/01/rdf-schema#label> "recommendation" .
+# 
+# http://purl.org/ontology/rec/core#recommender
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/2000/01/rdf-schema#domain> <http://purl.org/ontology/rec/core#RankedRecommendation> .
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/aerOS/building#RecommendationSystem> .
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/2000/01/rdf-schema#comment> "An agent, which provided/calculated this recommendation." .
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/rec/core#> .
+<http://purl.org/ontology/rec/core#recommender> <http://www.w3.org/2000/01/rdf-schema#label> "recommender" .
+# 
+# https://saref.etsi.org/core/hasResult
+<https://saref.etsi.org/core/hasResult> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://saref.etsi.org/core/hasResult> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/Observation> .
+<https://saref.etsi.org/core/hasResult> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/PropertyValue> .
+<https://saref.etsi.org/core/hasResult> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/hasResult> <http://www.w3.org/2000/01/rdf-schema#label> "has result" .
+# 
+# https://saref.etsi.org/core/hasState
+<https://saref.etsi.org/core/hasState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://saref.etsi.org/core/hasState> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/FeatureOfInterest> .
+<https://saref.etsi.org/core/hasState> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/State> .
+<https://saref.etsi.org/core/hasState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/hasState> <http://www.w3.org/2000/01/rdf-schema#label> "has state" .
+# 
+# https://saref.etsi.org/core/isMeasuredIn
+<https://saref.etsi.org/core/isMeasuredIn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://saref.etsi.org/core/isMeasuredIn> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/PropertyValue> .
+<https://saref.etsi.org/core/isMeasuredIn> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/UnitOfMeasure> .
+<https://saref.etsi.org/core/isMeasuredIn> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/isMeasuredIn> <http://www.w3.org/2000/01/rdf-schema#label> "is measured in" .
+# 
+# https://saref.etsi.org/core/madeBy
+<https://saref.etsi.org/core/madeBy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://saref.etsi.org/core/madeBy> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/Observation> .
+<https://saref.etsi.org/core/madeBy> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/FeatureOfInterest> .
+<https://saref.etsi.org/core/madeBy> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/madeBy> <http://www.w3.org/2000/01/rdf-schema#label> "made by" .
+# 
+# https://saref.etsi.org/core/observes
+<https://saref.etsi.org/core/observes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://saref.etsi.org/core/observes> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/Observation> .
+<https://saref.etsi.org/core/observes> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/Property> .
+<https://saref.etsi.org/core/observes> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/observes> <http://www.w3.org/2000/01/rdf-schema#label> "observes" .
+# 
+# https://w3id.org/aerOS/building#calculates
+<https://w3id.org/aerOS/building#calculates> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#calculates> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#OptimalCalculation> .
+<https://w3id.org/aerOS/building#calculates> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/Property> .
+<https://w3id.org/aerOS/building#calculates> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an optimal calculation of property." .
+<https://w3id.org/aerOS/building#calculates> <http://www.w3.org/2000/01/rdf-schema#label> "calculates" .
+# 
+# https://w3id.org/aerOS/building#forecasts
+<https://w3id.org/aerOS/building#forecasts> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#forecasts> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#Forecast> .
+<https://w3id.org/aerOS/building#forecasts> <http://www.w3.org/2000/01/rdf-schema#range> <https://saref.etsi.org/core/Property> .
+<https://w3id.org/aerOS/building#forecasts> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a forecast with the predicted property." .
+<https://w3id.org/aerOS/building#forecasts> <http://www.w3.org/2000/01/rdf-schema#label> "forecasts" .
+# 
+# https://w3id.org/aerOS/building#hasRankedPreference
+<https://w3id.org/aerOS/building#hasRankedPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#hasRankedPreference> <http://www.w3.org/2000/01/rdf-schema#domain> <http://xmlns.com/foaf/0.1/Person> .
+<https://w3id.org/aerOS/building#hasRankedPreference> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/aerOS/building#RankedPreference> .
+<https://w3id.org/aerOS/building#hasRankedPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a person with a ranked preference." .
+<https://w3id.org/aerOS/building#hasRankedPreference> <http://www.w3.org/2000/01/rdf-schema#label> "has ranked preference" .
+# 
+# https://w3id.org/aerOS/building#isContainedInRoom
+<https://w3id.org/aerOS/building#isContainedInRoom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#isContainedInRoom> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/seas/Room> .
+<https://w3id.org/aerOS/building#isContainedInRoom> <http://www.w3.org/2000/01/rdf-schema#comment> "Refers to a thing that is contained within a room." .
+<https://w3id.org/aerOS/building#isContainedInRoom> <http://www.w3.org/2000/01/rdf-schema#label> "is contained in room" .
+# 
+# https://w3id.org/aerOS/building#isContainedInZone
+<https://w3id.org/aerOS/building#isContainedInZone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#isContainedInZone> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/bot#Zone> .
+<https://w3id.org/bot#Zone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#isContainedInZone> <http://www.w3.org/2000/01/rdf-schema#comment> "Refers to a thing that is contained within a zone." .
+<https://w3id.org/aerOS/building#isContainedInZone> <http://www.w3.org/2000/01/rdf-schema#label> "is contained in zone" .
+# 
+# https://w3id.org/aerOS/building#isLocatedInStorey
+<https://w3id.org/aerOS/building#isLocatedInStorey> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#isLocatedInStorey> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/bot#Storey> .
+<https://w3id.org/bot#Storey> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#isLocatedInStorey> <http://www.w3.org/2000/01/rdf-schema#comment> "Refers to a thing that is located in a storey." .
+<https://w3id.org/aerOS/building#isLocatedInStorey> <http://www.w3.org/2000/01/rdf-schema#label> "is located in storey" .
+# 
+# https://w3id.org/aerOS/building#preferenceObject
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/ontology/olo/core#slot> .
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#RankedPreference> .
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/2000/01/rdf-schema#range> <http://purl.org/ontology/olo/core#Slot> .
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a ranked preference with the preferred thing." .
+<https://w3id.org/aerOS/building#preferenceObject> <http://www.w3.org/2000/01/rdf-schema#label> "preference object" .
+# 
+# https://w3id.org/aerOS/building#ratingAuthor
+<https://w3id.org/aerOS/building#ratingAuthor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#ratingAuthor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#Rating> .
+<https://w3id.org/aerOS/building#ratingAuthor> <http://www.w3.org/2000/01/rdf-schema#range> <http://xmlns.com/foaf/0.1/Person> .
+<https://w3id.org/aerOS/building#ratingAuthor> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a person with a rating." .
+<https://w3id.org/aerOS/building#ratingAuthor> <http://www.w3.org/2000/01/rdf-schema#label> "rating author" .
+# 
+# https://w3id.org/aerOS/building#ratingTarget
+<https://w3id.org/aerOS/building#ratingTarget> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/aerOS/building#ratingTarget> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#Rating> .
+<https://w3id.org/aerOS/building#ratingTarget> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a rating with the rated thing." .
+<https://w3id.org/aerOS/building#ratingTarget> <http://www.w3.org/2000/01/rdf-schema#label> "rating target" .
+# 
+# https://w3id.org/bot#containsElement
+<https://w3id.org/bot#containsElement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/bot#containsElement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/bot#Space> .
+<https://w3id.org/bot#containsElement> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/bot#Element> .
+<https://w3id.org/bot#containsElement> <http://www.w3.org/2000/01/rdf-schema#comment> "Relation to a building element contained in a zone." .
+<https://w3id.org/bot#containsElement> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/bot#> .
+<https://w3id.org/bot#containsElement> <http://www.w3.org/2000/01/rdf-schema#label> "contains element" .
+# 
+# https://w3id.org/bot#hasSpace
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/bot#Building> .
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/bot#Space> .
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/2000/01/rdf-schema#comment> "Relation to spaces contained in a zone. The typical domains of bot:hasSpace are instances of bot:Storey or bot:Building." .
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/bot#> .
+<https://w3id.org/bot#hasSpace> <http://www.w3.org/2000/01/rdf-schema#label> "has space" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/identifier
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#comment> "An unambiguous reference to the resource within a given context." .
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/dc/terms/> .
+<http://purl.org/dc/terms/identifier> <http://www.w3.org/2000/01/rdf-schema#label> "identifier" .
+# 
+# http://purl.org/ontology/olo/core#index
+<http://purl.org/ontology/olo/core#index> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://purl.org/ontology/olo/core#index> <http://www.w3.org/2000/01/rdf-schema#domain> <http://purl.org/ontology/olo/core#Slot> .
+<http://purl.org/ontology/olo/core#index> <http://www.w3.org/2000/01/rdf-schema#comment> "An index of a slot in an ordered list." .
+<http://purl.org/ontology/olo/core#index> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/olo/core#> .
+<http://purl.org/ontology/olo/core#index> <http://www.w3.org/2000/01/rdf-schema#label> "index" .
+# 
+# https://w3id.org/aerOS/building#isAvailable
+<https://w3id.org/aerOS/building#isAvailable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/aerOS/building#isAvailable> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#Desk> .
+<https://w3id.org/aerOS/building#isAvailable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/aerOS/building#isAvailable> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes whether a desk is available or not." .
+<https://w3id.org/aerOS/building#isAvailable> <http://www.w3.org/2000/01/rdf-schema#label> "is available" .
+# 
+# https://w3id.org/aerOS/building#presentInBuilding
+<https://w3id.org/aerOS/building#presentInBuilding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/aerOS/building#presentInBuilding> <http://www.w3.org/2000/01/rdf-schema#domain> <http://xmlns.com/foaf/0.1/Person> .
+<https://w3id.org/aerOS/building#presentInBuilding> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/aerOS/building#presentInBuilding> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes the presence of a person inside a building." .
+<https://w3id.org/aerOS/building#presentInBuilding> <http://www.w3.org/2000/01/rdf-schema#label> "present in building" .
+# 
+# https://w3id.org/aerOS/building#ratingValue
+<https://w3id.org/aerOS/building#ratingValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/aerOS/building#ratingValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/aerOS/building#Rating> .
+<https://w3id.org/aerOS/building#ratingValue> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the value of the rating." .
+<https://w3id.org/aerOS/building#ratingValue> <http://www.w3.org/2000/01/rdf-schema#label> "rating value" .
+# 
+# https://w3id.org/aerOS/building#roomPlacement
+<https://w3id.org/aerOS/building#roomPlacement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://w3id.org/aerOS/building#roomPlacement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#roomPlacement> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the location where the sensor is placed, i.e., indoors or outdoors." .
+<https://w3id.org/aerOS/building#roomPlacement> <http://www.w3.org/2000/01/rdf-schema#label> "room placement" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/ontology/olo/core#OrderedList
+<http://purl.org/ontology/olo/core#OrderedList> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.org/ontology/olo/core#OrderedList> <http://www.w3.org/2000/01/rdf-schema#comment> "An ordered list with a given length an indexed items." .
+<http://purl.org/ontology/olo/core#OrderedList> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/olo/core#> .
+<http://purl.org/ontology/olo/core#OrderedList> <http://www.w3.org/2000/01/rdf-schema#label> "Ordered List" .
+# 
+# http://purl.org/ontology/olo/core#Slot
+<http://purl.org/ontology/olo/core#Slot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.org/ontology/olo/core#Slot> <http://www.w3.org/2000/01/rdf-schema#comment> "A slot in an ordered list with a fixed index." .
+<http://purl.org/ontology/olo/core#Slot> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/olo/core#> .
+<http://purl.org/ontology/olo/core#Slot> <http://www.w3.org/2000/01/rdf-schema#label> "Slot" .
+# 
+# http://purl.org/ontology/rec/core#RankedRecommendation
+<http://purl.org/ontology/rec/core#RankedRecommendation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://purl.org/ontology/rec/core#RankedRecommendation> <http://www.w3.org/2000/01/rdf-schema#comment> "A ranked recommendation that includes an ordered list of recommendations." .
+<http://purl.org/ontology/rec/core#RankedRecommendation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://purl.org/ontology/rec/core#> .
+<http://purl.org/ontology/rec/core#RankedRecommendation> <http://www.w3.org/2000/01/rdf-schema#label> "Ranked Recommendation" .
+# 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://xmlns.com/foaf/0.1/> .
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/2000/01/rdf-schema#label> "Person" .
+# 
+# https://saref.etsi.org/core/Device
+<https://saref.etsi.org/core/Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/FeatureOfInterest> .
+<https://saref.etsi.org/core/Device> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device" .
+# 
+# https://saref.etsi.org/core/FeatureOfInterest
+<https://saref.etsi.org/core/FeatureOfInterest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/FeatureOfInterest> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/FeatureOfInterest> <http://www.w3.org/2000/01/rdf-schema#label> "Feature of interest" .
+# 
+# https://saref.etsi.org/core/Observation
+<https://saref.etsi.org/core/Observation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/Observation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/ProcedureExecution> .
+<https://saref.etsi.org/core/Observation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/Observation> <http://www.w3.org/2000/01/rdf-schema#label> "Observation" .
+# 
+# https://saref.etsi.org/core/ProcedureExecution
+<https://saref.etsi.org/core/ProcedureExecution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/ProcedureExecution> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/ProcedureExecution> <http://www.w3.org/2000/01/rdf-schema#label> "Procedure Execution" .
+# 
+# https://saref.etsi.org/core/Property
+<https://saref.etsi.org/core/Property> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/Property> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/Property> <http://www.w3.org/2000/01/rdf-schema#label> "Property" .
+# 
+# https://saref.etsi.org/core/PropertyValue
+<https://saref.etsi.org/core/PropertyValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/PropertyValue> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/PropertyValue> <http://www.w3.org/2000/01/rdf-schema#label> "Property Value" .
+# 
+# https://saref.etsi.org/core/Sensor
+<https://saref.etsi.org/core/Sensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/Sensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/Device> .
+<https://saref.etsi.org/core/Sensor> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/Sensor> <http://www.w3.org/2000/01/rdf-schema#label> "Sensor" .
+# 
+# https://saref.etsi.org/core/State
+<https://saref.etsi.org/core/State> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/State> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/State> <http://www.w3.org/2000/01/rdf-schema#label> "State" .
+# 
+# https://saref.etsi.org/core/UnitOfMeasure
+<https://saref.etsi.org/core/UnitOfMeasure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://saref.etsi.org/core/UnitOfMeasure> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://saref.etsi.org/core/> .
+<https://saref.etsi.org/core/UnitOfMeasure> <http://www.w3.org/2000/01/rdf-schema#label> "Unit Of Measure" .
+# 
+# https://w3id.org/aerOS/building#Desk
+<https://w3id.org/aerOS/building#Desk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#Desk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/bot#Element> .
+<https://w3id.org/aerOS/building#Desk> <http://www.w3.org/2000/01/rdf-schema#comment> "Working place composed of table, chair, and display." .
+<https://w3id.org/aerOS/building#Desk> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#Desk> <http://www.w3.org/2000/01/rdf-schema#label> "Desk" .
+# 
+# https://w3id.org/aerOS/building#Forecast
+<https://w3id.org/aerOS/building#Forecast> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#Forecast> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/ProcedureExecution> .
+<https://w3id.org/aerOS/building#Forecast> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents a prediction for a property." .
+<https://w3id.org/aerOS/building#Forecast> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#Forecast> <http://www.w3.org/2000/01/rdf-schema#label> "Forecast" .
+# 
+# https://w3id.org/aerOS/building#OnOffState
+<https://w3id.org/aerOS/building#OnOffState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#OnOffState> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/State> .
+<https://w3id.org/aerOS/building#OnOffState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state can be on or off, such as a smart switch." .
+<https://w3id.org/aerOS/building#OnOffState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#OnOffState> <http://www.w3.org/2000/01/rdf-schema#label> "On Off State" .
+# 
+# https://w3id.org/aerOS/building#OpenClosedState
+<https://w3id.org/aerOS/building#OpenClosedState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#OpenClosedState> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/State> .
+<https://w3id.org/aerOS/building#OpenClosedState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state can be open or closed, such as a window or a door." .
+<https://w3id.org/aerOS/building#OpenClosedState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#OpenClosedState> <http://www.w3.org/2000/01/rdf-schema#label> "Open Closed State" .
+# 
+# https://w3id.org/aerOS/building#OptimalCalculation
+<https://w3id.org/aerOS/building#OptimalCalculation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#OptimalCalculation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/ProcedureExecution> .
+<https://w3id.org/aerOS/building#OptimalCalculation> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the optimal calculation for a given property." .
+<https://w3id.org/aerOS/building#OptimalCalculation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#OptimalCalculation> <http://www.w3.org/2000/01/rdf-schema#label> "OptimalCalculation" .
+# 
+# https://w3id.org/aerOS/building#RankedPreference
+<https://w3id.org/aerOS/building#RankedPreference> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#RankedPreference> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/ontology/olo/core#OrderedList> .
+<https://w3id.org/aerOS/building#RankedPreference> <http://www.w3.org/2000/01/rdf-schema#comment> "Describes an ordered list of preferences." .
+<https://w3id.org/aerOS/building#RankedPreference> <http://www.w3.org/2000/01/rdf-schema#label> "Ranked Preference" .
+# 
+# https://w3id.org/aerOS/building#Rating
+<https://w3id.org/aerOS/building#Rating> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#Rating> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents the action of someone that rates a thing." .
+<https://w3id.org/aerOS/building#Rating> <http://www.w3.org/2000/01/rdf-schema#label> "Rating" .
+# 
+# https://w3id.org/aerOS/building#RecommendationSystem
+<https://w3id.org/aerOS/building#RecommendationSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#RecommendationSystem> <http://www.w3.org/2000/01/rdf-schema#comment> "Service responsible for providing recommendations to employees." .
+<https://w3id.org/aerOS/building#RecommendationSystem> <http://www.w3.org/2000/01/rdf-schema#label> "Recommendation System" .
+# 
+# https://w3id.org/aerOS/building#RoomDust
+<https://w3id.org/aerOS/building#RoomDust> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#RoomDust> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomDust> <http://www.w3.org/2000/01/rdf-schema#comment> "Groups properties related to the presence of dust in the air of a given room." .
+<https://w3id.org/aerOS/building#RoomDust> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#RoomDust> <http://www.w3.org/2000/01/rdf-schema#label> "Room Dust" .
+# 
+# https://w3id.org/aerOS/building#RoomGas
+<https://w3id.org/aerOS/building#RoomGas> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#RoomGas> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomGas> <http://www.w3.org/2000/01/rdf-schema#comment> "Groups properties related to the presence of gas in the air of a given room." .
+<https://w3id.org/aerOS/building#RoomGas> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#RoomGas> <http://www.w3.org/2000/01/rdf-schema#label> "Room Gas" .
+# 
+# https://w3id.org/aerOS/building#RoomProperty
+<https://w3id.org/aerOS/building#RoomProperty> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/aerOS/building#RoomProperty> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/Property> .
+<https://w3id.org/aerOS/building#RoomProperty> <http://www.w3.org/2000/01/rdf-schema#comment> "Represents an observable property of a given room." .
+<https://w3id.org/aerOS/building#RoomProperty> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building#> .
+<https://w3id.org/aerOS/building#RoomProperty> <http://www.w3.org/2000/01/rdf-schema#label> "Room Property" .
+# 
+# https://w3id.org/bot#Building
+<https://w3id.org/bot#Building> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/bot#Building> <http://www.w3.org/2000/01/rdf-schema#comment> "An independent unit of the built environment with a characteristic spatial structure, intended to serve at least one function or user activity [ISO-12006]. A bot:Building is a part of the physical world or a virtual world that is inherently both located in this world and having a 3D spatial extent, is contained in a building site, and can contain one or more storeys that are vertically connected." .
+<https://w3id.org/bot#Building> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/bot#> .
+<https://w3id.org/bot#Building> <http://www.w3.org/2000/01/rdf-schema#label> "Building" .
+# 
+# https://w3id.org/bot#Element
+<https://w3id.org/bot#Element> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/bot#Element> <http://www.w3.org/2000/01/rdf-schema#comment> "Constituent of a construction entity with a characteristic technical function, form or position [[ISO-12006], 3.4.7]." .
+<https://w3id.org/bot#Element> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/bot#> .
+<https://w3id.org/bot#Element> <http://www.w3.org/2000/01/rdf-schema#label> "Element" .
+# 
+# https://w3id.org/bot#Space
+<https://w3id.org/bot#Space> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/bot#Space> <http://www.w3.org/2000/01/rdf-schema#comment> "A part of the physical world or a virtual world whose 3D spatial extent is bounded actually or theoretically, and provides for certain functions within the zone it is contained in." .
+<https://w3id.org/bot#Space> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/bot#> .
+<https://w3id.org/bot#Space> <http://www.w3.org/2000/01/rdf-schema#label> "Space" .
+# 
+# https://w3id.org/bot#Storey
+# 
+# https://w3id.org/bot#Zone
+# 
+# https://w3id.org/seas/BuildingSpace
+<https://w3id.org/seas/BuildingSpace> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/seas/BuildingSpace> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/bot#Space> .
+<https://w3id.org/seas/BuildingSpace> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/seas/> .
+<https://w3id.org/seas/BuildingSpace> <http://www.w3.org/2000/01/rdf-schema#label> "Building Space" .
+# 
+# https://w3id.org/seas/Room
+<https://w3id.org/seas/Room> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/seas/Room> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://saref.etsi.org/core/FeatureOfInterest> .
+<https://w3id.org/seas/Room> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/seas/BuildingSpace> .
+<https://w3id.org/seas/Room> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/seas/> .
+<https://w3id.org/seas/Room> <http://www.w3.org/2000/01/rdf-schema#label> "Room" .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# https://w3id.org/aerOS/building#RoomAcetone
+<https://w3id.org/aerOS/building#RoomAcetone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomAcetone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomAcetone> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of acetone present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomAcetone> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomAcetone> <http://www.w3.org/2000/01/rdf-schema#label> "Room Acetone" .
+# 
+# https://w3id.org/aerOS/building#RoomAirQuality
+<https://w3id.org/aerOS/building#RoomAirQuality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomAirQuality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomAirQuality> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the air quality index (AQI) of a given room." .
+<https://w3id.org/aerOS/building#RoomAirQuality> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomAirQuality> <http://www.w3.org/2000/01/rdf-schema#label> "Room AirQuality" .
+# 
+# https://w3id.org/aerOS/building#RoomAlcohol
+<https://w3id.org/aerOS/building#RoomAlcohol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomAlcohol> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomAlcohol> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of alcohol present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomAlcohol> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomAlcohol> <http://www.w3.org/2000/01/rdf-schema#label> "Room Alcohol" .
+# 
+# https://w3id.org/aerOS/building#RoomCO
+<https://w3id.org/aerOS/building#RoomCO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomCO> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomCO> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of carbon monoxide (CO) present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomCO> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomCO> <http://www.w3.org/2000/01/rdf-schema#label> "Room CO" .
+# 
+# https://w3id.org/aerOS/building#RoomCO2
+<https://w3id.org/aerOS/building#RoomCO2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomCO2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomCO2> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of carbon dioxide (CO2) present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomCO2> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomCO2> <http://www.w3.org/2000/01/rdf-schema#label> "Room CO2" .
+# 
+# https://w3id.org/aerOS/building#RoomEnergy
+<https://w3id.org/aerOS/building#RoomEnergy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomEnergy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomEnergy> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the energy consumed by a given room." .
+<https://w3id.org/aerOS/building#RoomEnergy> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomEnergy> <http://www.w3.org/2000/01/rdf-schema#label> "Room Energy" .
+# 
+# https://w3id.org/aerOS/building#RoomHealth
+<https://w3id.org/aerOS/building#RoomHealth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomHealth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomHealth> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the health of a given room." .
+<https://w3id.org/aerOS/building#RoomHealth> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomHealth> <http://www.w3.org/2000/01/rdf-schema#label> "Room Health" .
+# 
+# https://w3id.org/aerOS/building#RoomHumidity
+<https://w3id.org/aerOS/building#RoomHumidity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomHumidity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomHumidity> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the humidity of a given room." .
+<https://w3id.org/aerOS/building#RoomHumidity> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomHumidity> <http://www.w3.org/2000/01/rdf-schema#label> "Room Humidity" .
+# 
+# https://w3id.org/aerOS/building#RoomNH4
+<https://w3id.org/aerOS/building#RoomNH4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomNH4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomNH4> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of ammonium (NH4) present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomNH4> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomNH4> <http://www.w3.org/2000/01/rdf-schema#label> "Room NH4" .
+# 
+# https://w3id.org/aerOS/building#RoomPM1
+<https://w3id.org/aerOS/building#RoomPM1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomPM1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomDust> .
+<https://w3id.org/aerOS/building#RoomPM1> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the air quality index (AQI) of a given room." .
+<https://w3id.org/aerOS/building#RoomPM1> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomPM1> <http://www.w3.org/2000/01/rdf-schema#label> "Room PM1" .
+# 
+# https://w3id.org/aerOS/building#RoomPM10
+<https://w3id.org/aerOS/building#RoomPM10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomPM10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomDust> .
+<https://w3id.org/aerOS/building#RoomPM10> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the air quality index (AQI) of a given room." .
+<https://w3id.org/aerOS/building#RoomPM10> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomPM10> <http://www.w3.org/2000/01/rdf-schema#label> "Room PM10" .
+# 
+# https://w3id.org/aerOS/building#RoomPM2.5
+<https://w3id.org/aerOS/building#RoomPM2.5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomPM2.5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomDust> .
+<https://w3id.org/aerOS/building#RoomPM2.5> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the air quality index (AQI) of a given room." .
+<https://w3id.org/aerOS/building#RoomPM2.5> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomPM2.5> <http://www.w3.org/2000/01/rdf-schema#label> "Room PM2.5" .
+# 
+# https://w3id.org/aerOS/building#RoomPower
+<https://w3id.org/aerOS/building#RoomPower> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomPower> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomPower> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the power consumed by a given room." .
+<https://w3id.org/aerOS/building#RoomPower> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomPower> <http://www.w3.org/2000/01/rdf-schema#label> "Room Power" .
+# 
+# https://w3id.org/aerOS/building#RoomPressure
+<https://w3id.org/aerOS/building#RoomPressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomPressure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomPressure> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the pressure of a given room." .
+<https://w3id.org/aerOS/building#RoomPressure> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomPressure> <http://www.w3.org/2000/01/rdf-schema#label> "Room Pressure" .
+# 
+# https://w3id.org/aerOS/building#RoomTemperature
+<https://w3id.org/aerOS/building#RoomTemperature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomTemperature> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomProperty> .
+<https://w3id.org/aerOS/building#RoomTemperature> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the temperature of a given room." .
+<https://w3id.org/aerOS/building#RoomTemperature> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomTemperature> <http://www.w3.org/2000/01/rdf-schema#label> "Room Temperature" .
+# 
+# https://w3id.org/aerOS/building#RoomToluene
+<https://w3id.org/aerOS/building#RoomToluene> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#RoomToluene> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#RoomGas> .
+<https://w3id.org/aerOS/building#RoomToluene> <http://www.w3.org/2000/01/rdf-schema#comment> "Property that represents the amount of toluene present in the air a given room." .
+<https://w3id.org/aerOS/building#RoomToluene> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#RoomToluene> <http://www.w3.org/2000/01/rdf-schema#label> "Room Toluene" .
+# 
+# https://w3id.org/aerOS/building#air_quality
+<https://w3id.org/aerOS/building#air_quality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#air_quality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#air_quality> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures air quality index (AQI) property of a room." .
+<https://w3id.org/aerOS/building#air_quality> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#air_quality> <http://www.w3.org/2000/01/rdf-schema#label> "Air Quality Sensor" .
+# 
+# https://w3id.org/aerOS/building#closedState
+<https://w3id.org/aerOS/building#closedState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#closedState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#OpenClosedState> .
+<https://w3id.org/aerOS/building#closedState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state is closed." .
+<https://w3id.org/aerOS/building#closedState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#closedState> <http://www.w3.org/2000/01/rdf-schema#label> "Closed State" .
+# 
+# https://w3id.org/aerOS/building#environmental
+<https://w3id.org/aerOS/building#environmental> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#environmental> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#environmental> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures temperature, humidity, and pressure properties of a room." .
+<https://w3id.org/aerOS/building#environmental> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#environmental> <http://www.w3.org/2000/01/rdf-schema#label> "THP Sensor" .
+# 
+# https://w3id.org/aerOS/building#environmental_dust
+<https://w3id.org/aerOS/building#environmental_dust> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#environmental_dust> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#environmental_dust> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures dust properties of a room." .
+<https://w3id.org/aerOS/building#environmental_dust> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#environmental_dust> <http://www.w3.org/2000/01/rdf-schema#label> "Dust Sensor" .
+# 
+# https://w3id.org/aerOS/building#environmental_gasses
+<https://w3id.org/aerOS/building#environmental_gasses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#environmental_gasses> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#environmental_gasses> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures gas properties of a room." .
+<https://w3id.org/aerOS/building#environmental_gasses> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#environmental_gasses> <http://www.w3.org/2000/01/rdf-schema#label> "Gas Sensor" .
+# 
+# https://w3id.org/aerOS/building#environmental_nop
+<https://w3id.org/aerOS/building#environmental_nop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#environmental_nop> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#environmental_nop> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures temperature and humidity properties of a room." .
+<https://w3id.org/aerOS/building#environmental_nop> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#environmental_nop> <http://www.w3.org/2000/01/rdf-schema#label> "TH Sensor" .
+# 
+# https://w3id.org/aerOS/building#offState
+<https://w3id.org/aerOS/building#offState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#offState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#OnOffState> .
+<https://w3id.org/aerOS/building#offState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state is off." .
+<https://w3id.org/aerOS/building#offState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#offState> <http://www.w3.org/2000/01/rdf-schema#label> "Off State" .
+# 
+# https://w3id.org/aerOS/building#onState
+<https://w3id.org/aerOS/building#onState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#onState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#OnOffState> .
+<https://w3id.org/aerOS/building#onState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state is on." .
+<https://w3id.org/aerOS/building#onState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#onState> <http://www.w3.org/2000/01/rdf-schema#label> "On State" .
+# 
+# https://w3id.org/aerOS/building#openState
+<https://w3id.org/aerOS/building#openState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#openState> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/aerOS/building#OpenClosedState> .
+<https://w3id.org/aerOS/building#openState> <http://www.w3.org/2000/01/rdf-schema#comment> "Denotes a device whose state is open." .
+<https://w3id.org/aerOS/building#openState> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#openState> <http://www.w3.org/2000/01/rdf-schema#label> "Open State" .
+# 
+# https://w3id.org/aerOS/building#power_meter
+<https://w3id.org/aerOS/building#power_meter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#power_meter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#power_meter> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of sensor that measures the energy and power consumption of a room." .
+<https://w3id.org/aerOS/building#power_meter> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#power_meter> <http://www.w3.org/2000/01/rdf-schema#label> "Power Meter" .
+# 
+# https://w3id.org/aerOS/building#smart_switch
+<https://w3id.org/aerOS/building#smart_switch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://w3id.org/aerOS/building#smart_switch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://saref.etsi.org/core/Sensor> .
+<https://w3id.org/aerOS/building#smart_switch> <http://www.w3.org/2000/01/rdf-schema#comment> "Type of switch that measures the energy and power consumption of a room." .
+<https://w3id.org/aerOS/building#smart_switch> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://w3id.org/aerOS/building> .
+<https://w3id.org/aerOS/building#smart_switch> <http://www.w3.org/2000/01/rdf-schema#label> "Smart Switch" .
+# 
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

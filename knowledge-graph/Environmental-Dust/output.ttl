@@ -1,0 +1,127 @@
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/DEG_C>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasValue> "20.990109" .
+
+<urn:Pilot5:Room:R105:RoomPM2.5:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPM2.5:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomPM2.5>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12> .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomPM2.5> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPM2.5>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomPM1> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPM1>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomPressure:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPressure:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomPressure> .
+
+<urn:Pilot5:Room:R105:RoomCO2> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomCO2>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Room:R105:RoomTemperature> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomTemperature> .
+
+<urn:Pilot5:Room:R105:RoomPM2.5:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPM2.5>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/MicroGM-PER-M3>;
+  <https://saref.etsi.org/core/hasValue> "2.693471" .
+
+<urn:Pilot5:Room:R105:RoomPM10:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomPM10>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPM10:Observation:Device:SenseAir-CO2-12_12:PropertyValue> .
+
+<urn:Pilot5:Room:R105:RoomCO2:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "9.490408";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomCO2>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasValue> "55.2";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PERCENT_RH> .
+
+<urn:Pilot5:Room:R105:RoomHumidity> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHumidity> .
+
+<urn:Pilot5:Room:R105:RoomPM10> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPM10>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomPressure> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPressure> .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105";
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomPressure:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "53.6";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPressure>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/HectoPA> .
+
+<urn:Pilot5:Room:R105:RoomPM1:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPM1:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomPM1>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomPM10:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "1.184728";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/MicroGM-PER-M3>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPM10> .
+
+<urn:Pilot5:Room:R105:RoomCO2:Observation:Device:SenseAir-CO2-12_12> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomCO2>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomCO2:Observation:Device:SenseAir-CO2-12_12:PropertyValue>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:SenseAir-CO2-12_12>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomPM1:Observation:Device:SenseAir-CO2-12_12:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/MicroGM-PER-M3>;
+  <https://saref.etsi.org/core/hasValue> "7.514563";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPM1> .
+
+<urn:Pilot5:Device:SenseAir-CO2-12_12> a <https://w3id.org/aerOS/building#environmental_dust>;
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1>;
+  <http://purl.org/dc/terms/identifier> "SenseAir-CO2-12_12";
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors" .

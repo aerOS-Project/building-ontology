@@ -1,0 +1,21 @@
+{
+  "site_id": "OTE-ACADEMY",
+  "placement": "indoors",
+  "municipality": "Marousi",
+  "zone_no": "1",
+  "desk_no": "",
+  "room_id": "R105",
+  "device_id": "84:CC:A8:48:89:F4",
+  "device_type": "environmental_gasses",
+  "application_id": "AEROS",
+  "floor_id": "1",
+  "building_id": "COSMOTE LABS",
+  "CO": 9.490408,
+  "NH4": 7.514563,
+  "ALCOHOL": 2.693471,
+  "TOLUENO": 1.184728,
+  "ACETONA": 0.990109,
+  "temperature": 25.2,
+  "humidity": 53.6,
+  "msg_timestamp": "2024-10-31T11:19:58"
+}

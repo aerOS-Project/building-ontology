@@ -1,0 +1,82 @@
+[
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "seas:Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy",
+    "type": "saref:PropertyOfInterest",
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomEnergy"
+    },
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy:Forecast",
+    "type": "a4bdg:Forecast",
+    "a4bdg:forecasts": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2023-09-25T07:35:00.126839437Z"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+    {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy:Forecast:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/KiloW-HR"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "22.2"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  }
+]

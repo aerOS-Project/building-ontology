@@ -1,0 +1,247 @@
+{
+  "@context" : {
+    "OpenClosedState" : {
+      "@id" : "https://w3id.org/aerOS/building#OpenClosedState"
+    },
+    "ratingAuthor" : {
+      "@id" : "https://w3id.org/aerOS/building#ratingAuthor",
+      "@type" : "@id"
+    },
+    "RankedPreference" : {
+      "@id" : "https://w3id.org/aerOS/building#RankedPreference"
+    },
+    "UnitOfMeasure" : {
+      "@id" : "https://saref.etsi.org/core/UnitOfMeasure"
+    },
+    "Space" : {
+      "@id" : "https://w3id.org/bot#Space"
+    },
+    "roomPlacement" : {
+      "@id" : "https://w3id.org/aerOS/building#roomPlacement"
+    },
+    "versionInfo" : {
+      "@id" : "http://www.w3.org/2002/07/owl#versionInfo"
+    },
+    "created" : {
+      "@id" : "http://purl.org/dc/terms/created"
+    },
+    "example" : {
+      "@id" : "http://purl.org/vocab/vann/example"
+    },
+    "hasSpace" : {
+      "@id" : "https://w3id.org/bot#hasSpace",
+      "@type" : "@id"
+    },
+    "license" : {
+      "@id" : "http://purl.org/dc/terms/license"
+    },
+    "index" : {
+      "@id" : "http://purl.org/ontology/olo/core#index"
+    },
+    "Room" : {
+      "@id" : "https://w3id.org/seas/Room"
+    },
+    "RoomGas" : {
+      "@id" : "https://w3id.org/aerOS/building#RoomGas"
+    },
+    "FeatureOfInterest" : {
+      "@id" : "https://saref.etsi.org/core/FeatureOfInterest"
+    },
+    "calculates" : {
+      "@id" : "https://w3id.org/aerOS/building#calculates",
+      "@type" : "@id"
+    },
+    "slot" : {
+      "@id" : "http://purl.org/ontology/olo/core#slot",
+      "@type" : "@id"
+    },
+    "label" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#label"
+    },
+    "isContainedInZone" : {
+      "@id" : "https://w3id.org/aerOS/building#isContainedInZone",
+      "@type" : "@id"
+    },
+    "Storey" : {
+      "@id" : "https://w3id.org/bot#Storey"
+    },
+    "recommender" : {
+      "@id" : "http://purl.org/ontology/rec/core#recommender",
+      "@type" : "@id"
+    },
+    "Person" : {
+      "@id" : "http://xmlns.com/foaf/0.1/Person"
+    },
+    "preferenceObject" : {
+      "@id" : "https://w3id.org/aerOS/building#preferenceObject",
+      "@type" : "@id"
+    },
+    "PropertyValue" : {
+      "@id" : "https://saref.etsi.org/core/PropertyValue"
+    },
+    "creator" : {
+      "@id" : "http://purl.org/dc/terms/creator"
+    },
+    "recommendation" : {
+      "@id" : "http://purl.org/ontology/rec/core#recommendation",
+      "@type" : "@id"
+    },
+    "OnOffState" : {
+      "@id" : "https://w3id.org/aerOS/building#OnOffState"
+    },
+    "RankedRecommendation" : {
+      "@id" : "http://purl.org/ontology/rec/core#RankedRecommendation"
+    },
+    "OrderedList" : {
+      "@id" : "http://purl.org/ontology/olo/core#OrderedList"
+    },
+    "ProcedureExecution" : {
+      "@id" : "https://saref.etsi.org/core/ProcedureExecution"
+    },
+    "Building" : {
+      "@id" : "https://w3id.org/bot#Building"
+    },
+    "forecasts" : {
+      "@id" : "https://w3id.org/aerOS/building#forecasts",
+      "@type" : "@id"
+    },
+    "Zone" : {
+      "@id" : "https://w3id.org/bot#Zone"
+    },
+    "createdWith" : {
+      "@id" : "https://w3id.org/mod#createdWith"
+    },
+    "Forecast" : {
+      "@id" : "https://w3id.org/aerOS/building#Forecast"
+    },
+    "identifier" : {
+      "@id" : "http://purl.org/dc/terms/identifier",
+      "@type" : "http://www.w3.org/2001/XMLSchema#string"
+    },
+    "item" : {
+      "@id" : "http://purl.org/ontology/olo/core#item",
+      "@type" : "@id"
+    },
+    "Rating" : {
+      "@id" : "https://w3id.org/aerOS/building#Rating"
+    },
+    "preferredNamespacePrefix" : {
+      "@id" : "http://purl.org/vocab/vann/preferredNamespacePrefix"
+    },
+    "isDefinedBy" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#isDefinedBy"
+    },
+    "Slot" : {
+      "@id" : "http://purl.org/ontology/olo/core#Slot"
+    },
+    "observes" : {
+      "@id" : "https://saref.etsi.org/core/observes",
+      "@type" : "@id"
+    },
+    "isLocatedInStorey" : {
+      "@id" : "https://w3id.org/aerOS/building#isLocatedInStorey",
+      "@type" : "@id"
+    },
+    "OptimalCalculation" : {
+      "@id" : "https://w3id.org/aerOS/building#OptimalCalculation"
+    },
+    "hasResult" : {
+      "@id" : "https://saref.etsi.org/core/hasResult",
+      "@type" : "@id"
+    },
+    "ratingValue" : {
+      "@id" : "https://w3id.org/aerOS/building#ratingValue"
+    },
+    "Property" : {
+      "@id" : "https://saref.etsi.org/core/Property"
+    },
+    "title" : {
+      "@id" : "http://purl.org/dc/terms/title"
+    },
+    "presentInBuilding" : {
+      "@id" : "https://w3id.org/aerOS/building#presentInBuilding",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "source" : {
+      "@id" : "http://purl.org/dc/terms/source"
+    },
+    "isMeasuredIn" : {
+      "@id" : "https://saref.etsi.org/core/isMeasuredIn",
+      "@type" : "@id"
+    },
+    "Desk" : {
+      "@id" : "https://w3id.org/aerOS/building#Desk"
+    },
+    "modified" : {
+      "@id" : "http://purl.org/dc/terms/modified"
+    },
+    "RoomProperty" : {
+      "@id" : "https://w3id.org/aerOS/building#RoomProperty"
+    },
+    "isAvailable" : {
+      "@id" : "https://w3id.org/aerOS/building#isAvailable",
+      "@type" : "http://www.w3.org/2001/XMLSchema#boolean"
+    },
+    "hasState" : {
+      "@id" : "https://saref.etsi.org/core/hasState",
+      "@type" : "@id"
+    },
+    "State" : {
+      "@id" : "https://saref.etsi.org/core/State"
+    },
+    "RoomDust" : {
+      "@id" : "https://w3id.org/aerOS/building#RoomDust"
+    },
+    "BuildingSpace" : {
+      "@id" : "https://w3id.org/seas/BuildingSpace"
+    },
+    "comment" : {
+      "@id" : "http://www.w3.org/2000/01/rdf-schema#comment"
+    },
+    "ranked_recommendation_object" : {
+      "@id" : "http://purl.org/ontology/rec/core#ranked_recommendation_object",
+      "@type" : "@id"
+    },
+    "ratingTarget" : {
+      "@id" : "https://w3id.org/aerOS/building#ratingTarget",
+      "@type" : "@id"
+    },
+    "hasRankedPreference" : {
+      "@id" : "https://w3id.org/aerOS/building#hasRankedPreference",
+      "@type" : "@id"
+    },
+    "RecommendationSystem" : {
+      "@id" : "https://w3id.org/aerOS/building#RecommendationSystem"
+    },
+    "Device" : {
+      "@id" : "https://saref.etsi.org/core/Device"
+    },
+    "isContainedInRoom" : {
+      "@id" : "https://w3id.org/aerOS/building#isContainedInRoom",
+      "@type" : "@id"
+    },
+    "Element" : {
+      "@id" : "https://w3id.org/bot#Element"
+    },
+    "madeBy" : {
+      "@id" : "https://saref.etsi.org/core/madeBy",
+      "@type" : "@id"
+    },
+    "description" : {
+      "@id" : "http://purl.org/dc/terms/description"
+    },
+    "preferredNamespaceUri" : {
+      "@id" : "http://purl.org/vocab/vann/preferredNamespaceUri"
+    },
+    "Observation" : {
+      "@id" : "https://saref.etsi.org/core/Observation"
+    },
+    "containsElement" : {
+      "@id" : "https://w3id.org/bot#containsElement",
+      "@type" : "@id"
+    },
+    "Sensor" : {
+      "@id" : "https://saref.etsi.org/core/Sensor"
+    }
+  }
+}

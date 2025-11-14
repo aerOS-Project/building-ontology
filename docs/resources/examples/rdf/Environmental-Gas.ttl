@@ -1,0 +1,132 @@
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomTemperature> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomTemperature>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/DEG_C>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasValue> "25.2" .
+
+<urn:Pilot5:Room:R105:RoomNH4:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomNH4>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomNH4:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4> .
+
+<urn:Pilot5:Room:R105:RoomAlcohol:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomAlcohol>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomAlcohol:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue> .
+
+<urn:Pilot5:Room:R105:RoomCO:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomCO>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomCO:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4> .
+
+<urn:Pilot5:Room:R105:RoomCO> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomCO> .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomToluene:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomToluene>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM>;
+  <https://saref.etsi.org/core/hasValue> "1.184728" .
+
+<urn:Pilot5:Room:R105:RoomNH4:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomNH4>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM>;
+  <https://saref.etsi.org/core/hasValue> "7.514563" .
+
+<urn:Pilot5:Room:R105:RoomAcetone:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomAcetone>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomAcetone:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomToluene:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomToluene:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomToluene>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4> .
+
+<urn:Pilot5:Room:R105:RoomAlcohol:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "2.693471";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomAlcohol>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM> .
+
+<urn:Pilot5:Room:R105:RoomToluene> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomToluene>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomCO:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "9.490408";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomCO> .
+
+<urn:Pilot5:Room:R105:RoomAcetone:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomAcetone>;
+  <https://saref.etsi.org/core/hasValue> "0.990109";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM> .
+
+<urn:Pilot5:Room:R105:RoomNH4> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomNH4>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomAlcohol> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomAlcohol>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1>;
+  <http://purl.org/dc/terms/identifier> "R105" .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PERCENT_RH>;
+  <https://saref.etsi.org/core/hasValue> "53.6";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHumidity> .
+
+<urn:Pilot5:Room:R105:RoomHumidity> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHumidity> .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4> a <https://w3id.org/aerOS/building#environmental_gasses>;
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors";
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1>;
+  <http://purl.org/dc/terms/identifier> "84:CC:A8:48:89:F4" .
+
+<urn:Pilot5:Room:R105:RoomAcetone> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomAcetone> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:84%3aCC%3aA8%3a48%3a89%3aF4>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:84%3aCC%3aA8%3a48%3a89%3aF4:PropertyValue> .

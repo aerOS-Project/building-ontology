@@ -1,0 +1,171 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix carml: <http://carml.taxonic.com/carml/> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix olo: <http://www.w3.org/ns/org#> .
+@prefix rec: <http://purl.org/ontology/rec/core#> .
+@prefix ex: <urn:Pilot5:Mapping:> .
+
+ex:RankedRecommendationEmployee a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Employee:{employee_id}" ;
+    rr:class a4bdg:Employee ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rec:recommendation ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation" ;
+    ] ;
+  ] ;
+.
+
+ex:RankedRecommendation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation" ;
+    rr:class rec:Recommendation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:length ;
+    rr:objectMap [
+      rr:constant "3" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rec:recommender ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:RecommendationSystem" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rec:ranked_recommendation_object ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:1" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rec:ranked_recommendation_object ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:2" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rec:ranked_recommendation_object ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:3" ;
+    ] ;
+  ] ;
+.
+
+ex:RankedRecommendationSlot1 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:1" ;
+    rr:class olo:Slot ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:index ;
+    rr:objectMap [
+      rr:constant "1" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:item ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Desk:{recommendations.desk_option_a}" ;
+      rr:termType rr:IRI ;
+    ] ;
+  ] ;
+.
+
+ex:RankedRecommendationSlot2 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:2" ;
+    rr:class olo:Slot ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:index ;
+    rr:objectMap [
+      rr:constant "2" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:item ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Desk:{recommendations.desk_option_b}" ;
+      rr:termType rr:IRI ;
+    ] ;
+  ] ;
+.
+
+ex:RankedRecommendationSlot3 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Employee:{employee_id}:RankedRecommendation:Slot:3" ;
+    rr:class olo:Slot ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:index ;
+    rr:objectMap [
+      rr:constant "3" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate olo:item ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Desk:{recommendations.desk_option_c}" ;
+      rr:termType rr:IRI ;
+    ] ;
+  ] ;
+.

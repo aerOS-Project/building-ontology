@@ -1,0 +1,257 @@
+[
+  {
+    "id": "urn:Pilot5:Employee:A1020002",
+    "type": "a4bdg:Employee",
+    "a4bdg:presentInBuilding": {
+      "type": "Property",
+      "value": "false"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "A1020002"
+    },
+    "a4bdg:rankedPreference": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Employee:A1020002:RankedPreference"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:3",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R105_01"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:B2030001:RankedPreference",
+    "type": "a4bdg:RankedPreference",
+    "a4bdg:preferenceObject": {
+      "type": "Relationship",
+      "object": [
+        "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:1",
+        "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:3",
+        "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:2"
+      ]
+    },
+    "olo:length": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:2",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R303_12"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "2"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020002:RankedPreference",
+    "type": "a4bdg:RankedPreference",
+    "a4bdg:preferenceObject": {
+      "type": "Relationship",
+      "object": [
+        "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:3",
+        "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:2",
+        "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:1"
+      ]
+    },
+    "olo:length": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:B2030001",
+    "type": "a4bdg:Employee",
+    "a4bdg:presentInBuilding": {
+      "type": "Property",
+      "value": "false"
+    },
+    "a4bdg:rankedPreference": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Employee:B2030001:RankedPreference"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "B2030001"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:2",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R108_07"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "2"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:1",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R204_02"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "1"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020002:RankedPreference:Slot:1",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "1"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R105_06"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:3",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "3"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R303_12"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001",
+    "type": "a4bdg:Employee",
+    "a4bdg:presentInBuilding": {
+      "type": "Property",
+      "value": "true"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "A1020001"
+    },
+    "a4bdg:rankedPreference": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Employee:A1020002:RankedPreference"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:B2030001:RankedPreference:Slot:2",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "2"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R512_05"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:1",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R105_01"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "1"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedPreference",
+    "type": "a4bdg:RankedPreference",
+    "a4bdg:preferenceObject": {
+      "type": "Relationship",
+      "object": [
+        "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:1",
+        "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:3",
+        "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:2"
+      ]
+    },
+    "olo:length": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedPreference:Slot:3",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "3"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R204_02"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  }
+]

@@ -1,0 +1,736 @@
+@prefix : <https://w3id.org/aerOS/building#> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix mod: <https://w3id.org/mod#> .
+@prefix olo: <http://purl.org/ontology/olo/core#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rec: <http://purl.org/ontology/rec/core#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix seas: <https://w3id.org/seas/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@base <https://w3id.org/aerOS/building#> .
+
+<https://w3id.org/aerOS/building> rdf:type owl:Ontology ;
+                                   owl:versionIRI <https://w3id.org/aerOS/building> ;
+                                   dcterms:created "2025-05-13"^^xsd:date ;
+                                   dcterms:creator "Ignacio Domínguez Martinez-Casanueva" ,
+                                                   "Lucía Cabanillas Rodríguez" ;
+                                   dcterms:description """
+                                    Ontology that defines the conceptual model for the Pilot 5 - Smart Building use case
+                                    """@en ;
+                                   dcterms:license <http://purl.org/NET/rdflicense/APACHE2.0> ;
+                                   dcterms:modified "2025-05-13"^^xsd:date ;
+                                   dcterms:source <https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology> ;
+                                   dcterms:title "aerOS Building ontology" ;
+                                   vann:preferredNamespacePrefix "a4bdg" ;
+                                   vann:preferredNamespaceUri a4bdg: ;
+                                   owl:versionInfo "v1.4.0" ;
+                                   mod:createdWith <https://chowlk.linkeddata.es/> .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/created
+dcterms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+dcterms:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+dcterms:modified rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+dcterms:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/example
+vann:example rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://purl.org/ontology/olo/core#item
+olo:item rdf:type owl:ObjectProperty ;
+         rdfs:domain olo:Slot ;
+         rdfs:range a4bdg:Desk ;
+         rdfs:comment "An item of a slot in an ordered list." ;
+         rdfs:isDefinedBy olo: ;
+         rdfs:label "item" .
+
+
+###  http://purl.org/ontology/olo/core#slot
+olo:slot rdf:type owl:ObjectProperty ;
+         rdfs:domain olo:OrderedList ;
+         rdfs:range olo:Slot ;
+         rdfs:comment "A slot in an ordered list." ;
+         rdfs:isDefinedBy olo: ;
+         rdfs:label "slot" .
+
+
+###  http://purl.org/ontology/rec/core#ranked_recommendation_object
+rec:ranked_recommendation_object rdf:type owl:ObjectProperty ;
+                                 rdfs:domain rec:RankedRecommendation ;
+                                 rdfs:range olo:Slot ;
+                                 rdfs:comment "A ranked recommendation object in a ranked recommendation." ;
+                                 rdfs:isDefinedBy rec: ;
+                                 rdfs:label "ranked recommendation object" .
+
+
+###  http://purl.org/ontology/rec/core#recommendation
+rec:recommendation rdf:type owl:ObjectProperty ;
+                   rdfs:range rec:RankedRecommendation ;
+                   rdfs:comment "Relates a recommendation to someone or something." ;
+                   rdfs:isDefinedBy rec: ;
+                   rdfs:label "recommendation" .
+
+
+###  http://purl.org/ontology/rec/core#recommender
+rec:recommender rdf:type owl:ObjectProperty ;
+                rdfs:domain rec:RankedRecommendation ;
+                rdfs:range a4bdg:RecommendationSystem ;
+                rdfs:comment "An agent, which provided/calculated this recommendation." ;
+                rdfs:isDefinedBy rec: ;
+                rdfs:label "recommender" .
+
+
+###  https://saref.etsi.org/core/hasResult
+saref:hasResult rdf:type owl:ObjectProperty ;
+                rdfs:domain saref:Observation ;
+                rdfs:range saref:PropertyValue ;
+                rdfs:isDefinedBy saref: ;
+                rdfs:label "has result" .
+
+
+###  https://saref.etsi.org/core/hasState
+saref:hasState rdf:type owl:ObjectProperty ;
+               rdfs:domain saref:FeatureOfInterest ;
+               rdfs:range saref:State ;
+               rdfs:isDefinedBy saref: ;
+               rdfs:label "has state" .
+
+
+###  https://w3id.org/aerOS/building#isContainedInRoom
+a4bdg:isContainedInRoom rdf:type owl:ObjectProperty ;
+                rdfs:range seas:Room ;
+                rdfs:comment "Refers to a thing that is contained within a room." ;
+                rdfs:label "is contained in room" .
+
+
+###  https://w3id.org/aerOS/building#isContainedInZone
+a4bdg:isContainedInZone rdf:type owl:ObjectProperty ;
+                rdfs:range bot:Zone ;
+                rdfs:comment "Refers to a thing that is contained within a zone." ;
+                rdfs:label "is contained in zone" .
+
+
+###  https://w3id.org/aerOS/building#isLocatedInStorey
+a4bdg:isLocatedInStorey rdf:type owl:ObjectProperty ;
+                rdfs:range bot:Storey ;
+                rdfs:comment "Refers to a thing that is located in a storey." ;
+                rdfs:label "is located in storey" .
+
+
+###  https://saref.etsi.org/core/isMeasuredIn
+saref:isMeasuredIn rdf:type owl:ObjectProperty ;
+                   rdfs:domain saref:PropertyValue ;
+                   rdfs:range saref:UnitOfMeasure ;
+                   rdfs:isDefinedBy saref: ;
+                   rdfs:label "is measured in" .
+
+
+###  https://saref.etsi.org/core/madeBy
+saref:madeBy rdf:type owl:ObjectProperty ;
+             rdfs:domain saref:Observation ;
+             rdfs:range saref:FeatureOfInterest ;
+             rdfs:isDefinedBy saref: ;
+             rdfs:label "made by" .
+
+
+###  https://saref.etsi.org/core/observes
+saref:observes rdf:type owl:ObjectProperty ;
+               rdfs:domain saref:Observation ;
+               rdfs:range saref:Property ;
+               rdfs:isDefinedBy saref: ;
+               rdfs:label "observes" .
+
+
+###  https://w3id.org/aerOS/building#calculates
+a4bdg:calculates rdf:type owl:ObjectProperty ;
+                rdfs:domain a4bdg:OptimalCalculation ;
+                rdfs:range saref:Property ;
+                rdfs:comment "Relates an optimal calculation of property." ;
+                rdfs:label "calculates" .
+
+
+###  https://w3id.org/aerOS/building#forecasts
+a4bdg:forecasts rdf:type owl:ObjectProperty ;
+                rdfs:domain a4bdg:Forecast ;
+                rdfs:range saref:Property ;
+                rdfs:comment "Relates a forecast with the predicted property." ;
+                rdfs:label "forecasts" .
+
+
+###  https://w3id.org/aerOS/building#hasRankedPreference
+a4bdg:hasRankedPreference rdf:type owl:ObjectProperty ;
+                          rdfs:domain foaf:Person ;
+                          rdfs:range a4bdg:RankedPreference ;
+                          rdfs:comment "Relates a person with a ranked preference." ;
+                          rdfs:label "has ranked preference" .
+
+
+###  https://w3id.org/aerOS/building#preferenceObject
+a4bdg:preferenceObject rdf:type owl:ObjectProperty ;
+                       rdfs:subPropertyOf olo:slot ;
+                       rdfs:domain a4bdg:RankedPreference ;
+                       rdfs:range olo:Slot ;
+                       rdfs:comment "Relates a ranked preference with the preferred thing." ;
+                       rdfs:label "preference object" .
+
+
+###  https://w3id.org/aerOS/building#ratingAuthor
+a4bdg:ratingAuthor rdf:type owl:ObjectProperty ;
+                   rdfs:domain a4bdg:Rating ;
+                   rdfs:range foaf:Person ;
+                   rdfs:comment "Relates a person with a rating." ;
+                   rdfs:label "rating author" .
+
+
+###  https://w3id.org/aerOS/building#ratingTarget
+a4bdg:ratingTarget rdf:type owl:ObjectProperty ;
+                   rdfs:domain a4bdg:Rating ;
+                   rdfs:comment "Relates a rating with the rated thing." ;
+                   rdfs:label "rating target" .
+
+
+###  https://w3id.org/bot#containsElement
+bot:containsElement rdf:type owl:ObjectProperty ;
+                    rdfs:domain bot:Space ;
+                    rdfs:range bot:Element ;
+                    rdfs:comment "Relation to a building element contained in a zone." ;
+                    rdfs:isDefinedBy bot: ;
+                    rdfs:label "contains element" .
+
+
+###  https://w3id.org/bot#hasSpace
+bot:hasSpace rdf:type owl:ObjectProperty ;
+             rdfs:domain bot:Building ;
+             rdfs:range bot:Space ;
+             rdfs:comment "Relation to spaces contained in a zone. The typical domains of bot:hasSpace are instances of bot:Storey or bot:Building." ;
+             rdfs:isDefinedBy bot: ;
+             rdfs:label "has space" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://purl.org/dc/terms/identifier
+dcterms:identifier rdf:type owl:DatatypeProperty ;
+                   rdfs:range xsd:string ;
+                   rdfs:comment "An unambiguous reference to the resource within a given context." ;
+                   rdfs:isDefinedBy dcterms: ;
+                   rdfs:label "identifier" .
+
+
+###  http://purl.org/ontology/olo/core#index
+olo:index rdf:type owl:DatatypeProperty ;
+          rdfs:domain olo:Slot ;
+          rdfs:comment "An index of a slot in an ordered list." ;
+          rdfs:isDefinedBy olo: ;
+          rdfs:label "index" .
+
+
+###  https://w3id.org/aerOS/building#isAvailable
+a4bdg:isAvailable rdf:type owl:DatatypeProperty ;
+                  rdfs:domain a4bdg:Desk ;
+                  rdfs:range xsd:boolean ;
+                  rdfs:comment "Denotes whether a desk is available or not." ;
+                  rdfs:label "is available" .
+
+
+###  https://w3id.org/aerOS/building#presentInBuilding
+a4bdg:presentInBuilding rdf:type owl:DatatypeProperty ;
+                        rdfs:domain foaf:Person ;
+                        rdfs:range xsd:boolean ;
+                        rdfs:comment "Denotes the presence of a person inside a building." ;
+                        rdfs:label "present in building" .
+
+
+###  https://w3id.org/aerOS/building#ratingValue
+a4bdg:ratingValue rdf:type owl:DatatypeProperty ;
+                  rdfs:domain a4bdg:Rating ;
+                  rdfs:comment "Represents the value of the rating." ;
+                  rdfs:label "rating value" .
+
+
+###  https://w3id.org/aerOS/building#roomPlacement
+a4bdg:roomPlacement rdf:type owl:DatatypeProperty ;
+                    rdfs:domain saref:Sensor ;
+                    rdfs:comment "Represents the location where the sensor is placed, i.e., indoors or outdoors." ;
+                    rdfs:label "room placement" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://purl.org/ontology/olo/core#OrderedList
+olo:OrderedList rdf:type owl:Class ;
+                rdfs:comment "An ordered list with a given length an indexed items." ;
+                rdfs:isDefinedBy olo: ;
+                rdfs:label "Ordered List" .
+
+
+###  http://purl.org/ontology/olo/core#Slot
+olo:Slot rdf:type owl:Class ;
+         rdfs:comment "A slot in an ordered list with a fixed index." ;
+         rdfs:isDefinedBy olo: ;
+         rdfs:label "Slot" .
+
+
+###  http://purl.org/ontology/rec/core#RankedRecommendation
+rec:RankedRecommendation rdf:type owl:Class ;
+                         rdfs:comment "A ranked recommendation that includes an ordered list of recommendations." ;
+                         rdfs:isDefinedBy rec: ;
+                         rdfs:label "Ranked Recommendation" .
+
+
+###  http://xmlns.com/foaf/0.1/Person
+foaf:Person rdf:type owl:Class ;
+            rdfs:isDefinedBy foaf: ;
+            rdfs:label "Person" .
+
+
+###  https://saref.etsi.org/core/Device
+saref:Device rdf:type owl:Class ;
+             rdfs:subClassOf saref:FeatureOfInterest ;
+             rdfs:isDefinedBy saref: ;
+             rdfs:label "Device" .
+
+
+###  https://saref.etsi.org/core/FeatureOfInterest
+saref:FeatureOfInterest rdf:type owl:Class ;
+                        rdfs:isDefinedBy saref: ;
+                        rdfs:label "Feature of interest" .
+
+
+###  https://saref.etsi.org/core/Observation
+saref:Observation rdf:type owl:Class ;
+                  rdfs:subClassOf saref:ProcedureExecution ;
+                  rdfs:isDefinedBy saref: ;
+                  rdfs:label "Observation" .
+
+
+###  https://saref.etsi.org/core/ProcedureExecution
+saref:ProcedureExecution rdf:type owl:Class ;
+                         rdfs:isDefinedBy saref: ;
+                         rdfs:label "Procedure Execution" .
+
+
+###  https://saref.etsi.org/core/Property
+saref:Property rdf:type owl:Class ;
+               rdfs:isDefinedBy saref: ;
+               rdfs:label "Property" .
+
+
+###  https://saref.etsi.org/core/PropertyValue
+saref:PropertyValue rdf:type owl:Class ;
+                    rdfs:isDefinedBy saref: ;
+                    rdfs:label "Property Value" .
+
+
+###  https://saref.etsi.org/core/Sensor
+saref:Sensor rdf:type owl:Class ;
+             rdfs:subClassOf saref:Device ;
+             rdfs:isDefinedBy saref: ;
+             rdfs:label "Sensor" .
+
+
+###  https://saref.etsi.org/core/State
+saref:State rdf:type owl:Class ;
+            rdfs:isDefinedBy saref: ;
+            rdfs:label "State" .
+
+
+###  https://saref.etsi.org/core/UnitOfMeasure
+saref:UnitOfMeasure rdf:type owl:Class ;
+                    rdfs:isDefinedBy saref: ;
+                    rdfs:label "Unit Of Measure" .
+
+
+###  https://w3id.org/aerOS/building#Desk
+a4bdg:Desk rdf:type owl:Class ;
+           rdfs:subClassOf bot:Element ;
+           rdfs:comment "Working place composed of table, chair, and display." ;
+           rdfs:isDefinedBy a4bdg: ;
+           rdfs:label "Desk" .
+
+
+###  https://w3id.org/aerOS/building#Forecast
+a4bdg:Forecast rdf:type owl:Class ;
+               rdfs:subClassOf saref:ProcedureExecution ;
+               rdfs:comment "Represents a prediction for a property." ;
+               rdfs:isDefinedBy a4bdg: ;
+               rdfs:label "Forecast" .
+
+
+###  https://w3id.org/aerOS/building#OnOffState
+a4bdg:OnOffState rdf:type owl:Class ;
+                 rdfs:subClassOf saref:State ;
+                 rdfs:comment "Denotes a device whose state can be on or off, such as a smart switch." ;
+                 rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                 rdfs:label "On Off State" .
+
+
+###  https://w3id.org/aerOS/building#OpenClosedState
+a4bdg:OpenClosedState rdf:type owl:Class ;
+                      rdfs:subClassOf saref:State ;
+                      rdfs:comment "Denotes a device whose state can be open or closed, such as a window or a door." ;
+                      rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                      rdfs:label "Open Closed State" .
+
+
+##  https://w3id.org/aerOS/building#OptimalCalculation
+a4bdg:OptimalCalculation rdf:type owl:Class ;
+               rdfs:subClassOf saref:ProcedureExecution ;
+               rdfs:comment "Represents the optimal calculation for a given property." ;
+               rdfs:isDefinedBy a4bdg: ;
+               rdfs:label "OptimalCalculation" .
+
+
+###  https://w3id.org/aerOS/building#RankedPreference
+a4bdg:RankedPreference rdf:type owl:Class ;
+                       rdfs:subClassOf olo:OrderedList ;
+                       rdfs:comment "Describes an ordered list of preferences." ;
+                       rdfs:label "Ranked Preference" .
+
+
+###  https://w3id.org/aerOS/building#Rating
+a4bdg:Rating rdf:type owl:Class ;
+             rdfs:comment "Represents the action of someone that rates a thing." ;
+             rdfs:label "Rating" .
+
+
+###  https://w3id.org/aerOS/building#RecommendationSystem
+a4bdg:RecommendationSystem rdf:type owl:Class ;
+                           rdfs:comment "Service responsible for providing recommendations to employees." ;
+                           rdfs:label "Recommendation System" .
+
+
+###  https://w3id.org/aerOS/building#RoomDust
+a4bdg:RoomDust rdf:type owl:Class ;
+               rdfs:subClassOf a4bdg:RoomProperty ;
+               rdfs:comment "Groups properties related to the presence of dust in the air of a given room." ;
+               rdfs:isDefinedBy a4bdg: ;
+               rdfs:label "Room Dust" .
+
+
+###  https://w3id.org/aerOS/building#RoomGas
+a4bdg:RoomGas rdf:type owl:Class ;
+              rdfs:subClassOf a4bdg:RoomProperty ;
+              rdfs:comment "Groups properties related to the presence of gas in the air of a given room." ;
+              rdfs:isDefinedBy a4bdg: ;
+              rdfs:label "Room Gas" .
+
+
+###  https://w3id.org/aerOS/building#RoomProperty
+a4bdg:RoomProperty rdf:type owl:Class ;
+                   rdfs:subClassOf saref:Property ;
+                   rdfs:comment "Represents an observable property of a given room." ;
+                   rdfs:isDefinedBy a4bdg: ;
+                   rdfs:label "Room Property" .
+
+
+###  https://w3id.org/bot#Building
+bot:Building rdf:type owl:Class ;
+             rdfs:comment "An independent unit of the built environment with a characteristic spatial structure, intended to serve at least one function or user activity [ISO-12006]. A bot:Building is a part of the physical world or a virtual world that is inherently both located in this world and having a 3D spatial extent, is contained in a building site, and can contain one or more storeys that are vertically connected." ;
+             rdfs:isDefinedBy bot: ;
+             rdfs:label "Building" .
+
+
+###  https://w3id.org/bot#Element
+bot:Element rdf:type owl:Class ;
+            rdfs:comment "Constituent of a construction entity with a characteristic technical function, form or position [[ISO-12006], 3.4.7]." ;
+            rdfs:isDefinedBy bot: ;
+            rdfs:label "Element" .
+
+
+###  https://w3id.org/bot#Space
+bot:Space rdf:type owl:Class ;
+          rdfs:comment "A part of the physical world or a virtual world whose 3D spatial extent is bounded actually or theoretically, and provides for certain functions within the zone it is contained in." ;
+          rdfs:isDefinedBy bot: ;
+          rdfs:label "Space" .
+
+
+###  https://w3id.org/seas/BuildingSpace
+seas:BuildingSpace rdf:type owl:Class ;
+                   rdfs:subClassOf bot:Space ;
+                   rdfs:isDefinedBy seas: ;
+                   rdfs:label "Building Space" .
+
+
+###  https://w3id.org/seas/Room
+seas:Room rdf:type owl:Class ;
+          rdfs:subClassOf saref:FeatureOfInterest ,
+                          seas:BuildingSpace ;
+          rdfs:isDefinedBy seas: ;
+          rdfs:label "Room" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://w3id.org/aerOS/building#air_quality
+a4bdg:air_quality rdf:type owl:NamedIndividual ,
+                                saref:Sensor ;
+                       rdfs:comment "Type of sensor that measures air quality index (AQI) property of a room." ;
+                       rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                       rdfs:label "Air Quality Sensor" .
+
+
+###  https://w3id.org/aerOS/building#environmental_dust
+a4bdg:environmental_dust rdf:type owl:NamedIndividual ,
+                          saref:Sensor ;
+                 rdfs:comment "Type of sensor that measures dust properties of a room." ;
+                 rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                 rdfs:label "Dust Sensor" .
+
+
+###  https://w3id.org/aerOS/building#environmental_gasses
+a4bdg:environmental_gasses rdf:type owl:NamedIndividual ,
+                         saref:Sensor ;
+                rdfs:comment "Type of sensor that measures gas properties of a room." ;
+                rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                rdfs:label "Gas Sensor" .
+
+
+###  https://w3id.org/aerOS/building#power_meter
+a4bdg:power_meter rdf:type owl:NamedIndividual ,
+                           saref:Sensor ;
+                  rdfs:comment "Type of sensor that measures the energy and power consumption of a room." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Power Meter" .
+
+
+###  https://w3id.org/aerOS/building#RoomAcetone
+a4bdg:RoomAcetone rdf:type owl:NamedIndividual ,
+                           a4bdg:RoomGas ;
+                  rdfs:comment "Property that represents the amount of acetone present in the air a given room." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Room Acetone" .
+
+
+###  https://w3id.org/aerOS/building#RoomAirQuality
+a4bdg:RoomAirQuality rdf:type owl:NamedIndividual ,
+                              a4bdg:RoomProperty ;
+                     rdfs:comment "Property that represents the air quality index (AQI) of a given room." ;
+                     rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                     rdfs:label "Room AirQuality" .
+
+
+###  https://w3id.org/aerOS/building#RoomAlcohol
+a4bdg:RoomAlcohol rdf:type owl:NamedIndividual ,
+                           a4bdg:RoomGas ;
+                  rdfs:comment "Property that represents the amount of alcohol present in the air a given room." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Room Alcohol" .
+
+
+###  https://w3id.org/aerOS/building#RoomCO
+a4bdg:RoomCO rdf:type owl:NamedIndividual ,
+                      a4bdg:RoomGas ;
+             rdfs:comment "Property that represents the amount of carbon monoxide (CO) present in the air a given room." ;
+             rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+             rdfs:label "Room CO" .
+
+
+###  https://w3id.org/aerOS/building#RoomCO2
+a4bdg:RoomCO2 rdf:type owl:NamedIndividual ,
+                       a4bdg:RoomGas ;
+              rdfs:comment "Property that represents the amount of carbon dioxide (CO2) present in the air a given room." ;
+              rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+              rdfs:label "Room CO2" .
+
+
+###  https://w3id.org/aerOS/building#RoomEnergy
+a4bdg:RoomEnergy rdf:type owl:NamedIndividual ,
+                          a4bdg:RoomProperty ;
+                 rdfs:comment "Property that represents the energy consumed by a given room." ;
+                 rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                 rdfs:label "Room Energy" .
+
+
+###  https://w3id.org/aerOS/building#RoomHealth
+a4bdg:RoomHealth rdf:type owl:NamedIndividual ,
+                          a4bdg:RoomProperty ;
+                 rdfs:comment "Property that represents the health of a given room." ;
+                 rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                 rdfs:label "Room Health" .
+
+
+###  https://w3id.org/aerOS/building#RoomHumidity
+a4bdg:RoomHumidity rdf:type owl:NamedIndividual ,
+                            a4bdg:RoomProperty ;
+                   rdfs:comment "Property that represents the humidity of a given room." ;
+                   rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                   rdfs:label "Room Humidity" .
+
+
+###  https://w3id.org/aerOS/building#RoomNH4
+a4bdg:RoomNH4 rdf:type owl:NamedIndividual ,
+                       a4bdg:RoomGas ;
+              rdfs:comment "Property that represents the amount of ammonium (NH4) present in the air a given room." ;
+              rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+              rdfs:label "Room NH4" .
+
+
+###  https://w3id.org/aerOS/building#RoomPM1
+a4bdg:RoomPM1 rdf:type owl:NamedIndividual ,
+                       a4bdg:RoomDust ;
+              rdfs:comment "Property that represents the air quality index (AQI) of a given room." ;
+              rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+              rdfs:label "Room PM1" .
+
+
+###  https://w3id.org/aerOS/building#RoomPM10
+a4bdg:RoomPM10 rdf:type owl:NamedIndividual ,
+                        a4bdg:RoomDust ;
+               rdfs:comment "Property that represents the air quality index (AQI) of a given room." ;
+               rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+               rdfs:label "Room PM10" .
+
+
+###  https://w3id.org/aerOS/building#RoomPM2.5
+a4bdg:RoomPM2.5 rdf:type owl:NamedIndividual ,
+                         a4bdg:RoomDust ;
+                rdfs:comment "Property that represents the air quality index (AQI) of a given room." ;
+                rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                rdfs:label "Room PM2.5" .
+
+
+###  https://w3id.org/aerOS/building#RoomPower
+a4bdg:RoomPower rdf:type owl:NamedIndividual ,
+                         a4bdg:RoomProperty ;
+                rdfs:comment "Property that represents the power consumed by a given room." ;
+                rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                rdfs:label "Room Power" .
+
+
+###  https://w3id.org/aerOS/building#RoomPressure
+a4bdg:RoomPressure rdf:type owl:NamedIndividual ,
+                            a4bdg:RoomProperty ;
+                   rdfs:comment "Property that represents the pressure of a given room." ;
+                   rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                   rdfs:label "Room Pressure" .
+
+
+###  https://w3id.org/aerOS/building#RoomTemperature
+a4bdg:RoomTemperature rdf:type owl:NamedIndividual ,
+                               a4bdg:RoomProperty ;
+                      rdfs:comment "Property that represents the temperature of a given room." ;
+                      rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                      rdfs:label "Room Temperature" .
+
+
+###  https://w3id.org/aerOS/building#RoomToluene
+a4bdg:RoomToluene rdf:type owl:NamedIndividual ,
+                           a4bdg:RoomGas ;
+                  rdfs:comment "Property that represents the amount of toluene present in the air a given room." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Room Toluene" .
+
+
+###  https://w3id.org/aerOS/building#smart_switch
+a4bdg:smart_switch rdf:type owl:NamedIndividual ,
+                           saref:Sensor ;
+                  rdfs:comment "Type of switch that measures the energy and power consumption of a room." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Smart Switch" .
+
+
+###  https://w3id.org/aerOS/building#environmental
+a4bdg:environmental rdf:type owl:NamedIndividual ,
+                         saref:Sensor ;
+                rdfs:comment "Type of sensor that measures temperature, humidity, and pressure properties of a room." ;
+                rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                rdfs:label "THP Sensor" .
+
+
+###  https://w3id.org/aerOS/building#environmental_nop
+a4bdg:environmental_nop rdf:type owl:NamedIndividual ,
+                        saref:Sensor ;
+               rdfs:comment "Type of sensor that measures temperature and humidity properties of a room." ;
+               rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+               rdfs:label "TH Sensor" .
+
+
+###  https://w3id.org/aerOS/building#closedState
+a4bdg:closedState rdf:type owl:NamedIndividual ,
+                           a4bdg:OpenClosedState ;
+                  rdfs:comment "Denotes a device whose state is closed." ;
+                  rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                  rdfs:label "Closed State" .
+
+
+###  https://w3id.org/aerOS/building#offState
+a4bdg:offState rdf:type owl:NamedIndividual ,
+                        a4bdg:OnOffState ;
+               rdfs:comment "Denotes a device whose state is off." ;
+               rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+               rdfs:label "Off State" .
+
+
+###  https://w3id.org/aerOS/building#onState
+a4bdg:onState rdf:type owl:NamedIndividual ,
+                       a4bdg:OnOffState ;
+              rdfs:comment "Denotes a device whose state is on." ;
+              rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+              rdfs:label "On State" .
+
+
+###  https://w3id.org/aerOS/building#openState
+a4bdg:openState rdf:type owl:NamedIndividual ,
+                         a4bdg:OpenClosedState ;
+                rdfs:comment "Denotes a device whose state is open." ;
+                rdfs:isDefinedBy <https://w3id.org/aerOS/building> ;
+                rdfs:label "Open State" .
+
+
+###  Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi

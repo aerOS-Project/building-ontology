@@ -1,0 +1,45 @@
+<urn:Pilot5:Room:R105:RoomPower> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPower> ;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomEnergy> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomEnergy> ;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomPower:Observation:Device:10502070602:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/W>;
+  <https://saref.etsi.org/core/hasValue> "3050.26";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPower> .
+
+<urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10502070602> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomEnergy>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:10502070602>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10502070602:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10502070602:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomEnergy>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/KiloW-HR>;
+  <https://saref.etsi.org/core/hasValue> "4039.73" .
+
+<urn:Pilot5:Device:10502070602> a <https://w3id.org/aerOS/building#smart_switch>;
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1>;
+  <http://purl.org/dc/terms/identifier> "10502070602";
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors" .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105";
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1> .
+
+<urn:Pilot5:Room:R105:RoomPower:Observation:Device:10502070602> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:10502070602>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPower:Observation:Device:10502070602:PropertyValue>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomPower>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .

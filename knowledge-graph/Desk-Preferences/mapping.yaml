@@ -1,0 +1,73 @@
+prefixes:
+  a4bdg: "https://w3id.org/aerOS/building#"
+  bot: "https://w3id.org/bot#"
+  dcterms: "http://purl.org/dc/terms/"
+  foaf: "http://xmlns.com/foaf/0.1/#"
+  grel: "http://users.ugent.be/~bjdmeest/function/grel.ttl#"
+  morph-kgc: "https://github.com/morph-kgc/morph-kgc/function/built-in.ttl#"
+  olo: "http://purl.org/ontology/olo/core#"
+  org: "http://www.w3.org/ns/org#"
+  rec: "http://purl.org/ontology/rec/core#"
+  seas: "https://w3id.org/seas/"
+  ex: "urn:Pilot5:"
+
+mappings:
+  employees:
+    sources:
+      table: EMPLOYEES_PREFERENCES
+      queryFormulation: sql2008
+    s: ex:Employee:$(Id)
+    po:
+      - [a, a4bdg:Employee]
+      - [dcterms:identifier, $(Id), xsd:string]
+      - [a4bdg:rankedPreference, ex:Employee:$(Id):RankedPreference]
+      - p: a4bdg:presentInBuilding
+        o:
+          - function: grel:controls_if
+            datatype: xsd:boolean
+            parameters:
+              - [grel:bool_b, "'1' == '$(Presence)'"]
+              - [grel:any_true, "true"]
+              - [grel:any_false, "false"]
+
+  ranked_preference:
+    sources:
+      table: EMPLOYEES_PREFERENCES
+      queryFormulation: mysql
+    s: ex:Employee:$(Id):RankedPreference
+    po:
+      - [a, a4bdg:RankedPreference]
+      - [olo:length, "3", xsd:nonNegativeInteger]
+      - [a4bdg:preferenceObject, ex:Employee:$(Id):RankedPreference:Slot:1]
+      - [a4bdg:preferenceObject, ex:Employee:$(Id):RankedPreference:Slot:2]
+      - [a4bdg:preferenceObject, ex:Employee:$(Id):RankedPreference:Slot:3]
+
+  slot1_preferences:
+    sources:
+      table: EMPLOYEES_PREFERENCES
+      queryFormulation: mysql
+    s: ex:Employee:$(Id):RankedPreference:Slot:1
+    po:
+      - [a, olo:Slot]
+      - [olo:index, "1", xsd:positiveInteger]
+      - [olo:item, ex:Desk:$(DeskPref_A)]
+
+  slot2_preferences:
+    sources:
+      table: EMPLOYEES_PREFERENCES
+      queryFormulation: mysql
+    s: ex:Employee:$(Id):RankedPreference:Slot:2
+    po:
+      - [a, olo:Slot]
+      - [olo:index, "2", xsd:positiveInteger]
+      - [olo:item, ex:Desk:$(DeskPref_B)]
+
+  slot3_preferences:
+    sources:
+      table: EMPLOYEES_PREFERENCES
+      queryFormulation: mysql
+    s: ex:Employee:$(Id):RankedPreference:Slot:3
+    po:
+      - [a, olo:Slot]
+      - [olo:index, "3", xsd:positiveInteger]
+      - [olo:item, ex:Desk:$(DeskPref_C)]

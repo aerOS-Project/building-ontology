@@ -1,0 +1,277 @@
+[
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "seas:Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomHumidity",
+    "type": "saref:PropertyOfInterest",
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomHumidity"
+    },
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomHumidity:Forecast",
+    "type": "a4bdg:Forecast",
+    "a4bdg:forecasts": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomHumidity"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomHumidity:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2023-09-25T07:35:00.126839437Z"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomHumidity:Forecast:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomHumidity"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/PERCENT_RH"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "22.2"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomTemperature",
+    "type": "saref:PropertyOfInterest",
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomTemperature"
+    },
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomTemperature:Forecast",
+    "type": "a4bdg:Forecast",
+    "a4bdg:forecasts": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomTemperature"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomTemperature:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2023-09-25T07:35:00.126839437Z"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomTemperature:Forecast:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomTemperature"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/DEG_C"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "22.2"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomCO2",
+    "type": "saref:PropertyOfInterest",
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomCO2"
+    },
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomCO2:Forecast",
+    "type": "a4bdg:Forecast",
+    "a4bdg:forecasts": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomCO2"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomCO2:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2023-09-25T07:35:00.126839437Z"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomCO2:Forecast:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomCO2"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/DEG_C"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "22.2"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPM2.5",
+    "type": "saref:PropertyOfInterest",
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomPM2.5"
+    },
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPM2.5:Forecast",
+    "type": "a4bdg:Forecast",
+    "a4bdg:forecasts": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPM2.5"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPM2.5:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2023-09-25T07:35:00.126839437Z"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPM2.5:Forecast:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPM2.5"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/DEG_C"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "22.2"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  }
+]

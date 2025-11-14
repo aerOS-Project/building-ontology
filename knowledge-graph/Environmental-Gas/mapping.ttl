@@ -1,0 +1,1039 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix carml: <http://carml.taxonic.com/carml/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix seas: <https://w3id.org/seas/> .
+@prefix bot: <https://w3id.org/bot#> .
+@prefix ex: <urn:Pilot5:TriplesMap:> .
+
+##################################
+### START Storey ###
+
+ex:Storey a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Storey:{floor_id}" ;
+    rr:class bot:Storey ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "floor_id" ;
+    ] ;
+  ] ;
+.
+
+### END Storey ###
+##################################
+
+##################################
+### START Room ###
+
+ex:Room a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}" ;
+    rr:class seas:Room ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "room_id" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isLocatedInStorey ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Storey:{floor_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room ###
+##################################
+
+##################################
+### START Zone ###
+
+ex:Zone a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:Zone:{zone_no}" ;
+    rr:class bot:Zone ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "zone_no" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:isContainedInRoom ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Zone ###
+##################################
+
+##################################
+### START Device ###
+
+ex:Device a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Device:{device_id}" ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate rdf:type ;
+    rr:objectMap [
+      rr:template "https://w3id.org/aerOS/building#{device_type}" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "device_id" ;
+    ] ;
+  ] ;
+
+  # Workaround for representing placement due to current limitations in RML
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:roomPlacement ;
+    rr:objectMap [
+      rml:reference "placement" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:isContainedInZone ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:Zone:{zone_no}" ;
+    ] ;
+  ] ;
+.
+### END Device ###
+##################################
+
+##################################
+### START Room Humidity Property of Interest ###
+
+ex:RoomHumidity a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomHumidity ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Property of Interest ###
+##################################
+
+##################################
+### START Room Humidity Observation ###
+
+ex:RoomHumidityObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Observation ###
+###################################
+
+##################################
+### START Room Humidity Observation Property Value ###
+
+ex:RoomHumidityObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "humidity" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PERCENT_RH ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity";
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Observation Property Value ###
+###################################
+
+##################################
+### START Room Temperature Property of Interest ###
+
+ex:RoomTemperature a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomTemperature ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Property of Interest ###
+##################################
+
+##################################
+### START Room Temperature Observation ###
+
+ex:RoomTemperatureObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Observation ###
+###################################
+
+##################################
+### START Room Temperature Observation Property Value ###
+
+ex:RoomTemperatureObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "temperature" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:DEG_C ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature";
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Observation Property Value ###
+###################################
+
+##################################
+### START Room Acetone Property of Interest ###
+
+ex:RoomAcetone a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomAcetone ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Acetone Property of Interest ###
+##################################
+
+##################################
+### START Room Acetone Observation ###
+
+ex:RoomAcetoneObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Acetone Observation ###
+###################################
+
+##################################
+### START Room Acetone Observation Property Value ###
+
+ex:RoomAcetoneObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "ACETONA" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAcetone";
+    ] ;
+  ] ;
+.
+
+### END Room Acetone Observation Property Value ###
+###################################
+
+##################################
+### START Room Alcohol Property of Interest ###
+
+ex:RoomAlcohol a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomAlcohol ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Alcohol Property of Interest ###
+##################################
+
+##################################
+### START Room Alcohol Observation ###
+
+ex:RoomAlcoholObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Alcohol Observation ###
+###################################
+
+##################################
+### START Room Alcohol Observation Property Value ###
+
+ex:RoomAlcoholObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "ALCOHOL" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomAlcohol";
+    ] ;
+  ] ;
+.
+
+### END Room Alcohol Observation Property Value ###
+###################################
+
+##################################
+### START Room CO Property of Interest ###
+
+ex:RoomCO a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomCO ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room CO Property of Interest ###
+##################################
+
+##################################
+### START Room CO Observation ###
+
+ex:RoomCOObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room CO Observation ###
+###################################
+
+##################################
+### START Room CO Observation Property Value ###
+
+ex:RoomCOObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "CO" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO";
+    ] ;
+  ] ;
+.
+
+### END Room CO Observation Property Value ###
+###################################
+
+##################################
+### START Room NH4 Property of Interest ###
+
+ex:RoomNH4 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomNH4" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomNH4 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room NH4 Property of Interest ###
+##################################
+
+##################################
+### START Room NH4 Observation ###
+
+ex:RoomNH4Observation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomNH4:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomNH4:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomNH4" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room NH4 Observation ###
+###################################
+
+##################################
+### START Room NH4 Observation Property Value ###
+
+ex:RoomNH4ObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomNH4:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "NH4" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomNH4";
+    ] ;
+  ] ;
+.
+
+### END Room NH4 Observation Property Value ###
+###################################
+
+##################################
+### START Room Toluene Property of Interest ###
+
+ex:RoomToluene a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomToluene" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomToluene ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Toluene Property of Interest ###
+##################################
+
+##################################
+### START Room Toluene Observation ###
+
+ex:RoomTolueneObservation a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomToluene:Observation:Device:{device_id}" ;
+    rr:class saref:Observation ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "msg_timestamp" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomToluene:Observation:Device:{device_id}:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:observes ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomToluene" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:madeBy ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Device:{device_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Toluene Observation ###
+###################################
+
+##################################
+### START Room Toluene Observation Property Value ###
+
+ex:RoomTolueneObservationPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomToluene:Observation:Device:{device_id}:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "TOLUENO" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomToluene";
+    ] ;
+  ] ;
+.
+
+### END Room Toluene Observation Property Value ###
+###################################

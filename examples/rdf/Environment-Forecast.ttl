@@ -1,0 +1,58 @@
+<urn:Pilot5:Room:R105:RoomCO2:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomCO2>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PPM>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomTemperature> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomTemperature> .
+
+<urn:Pilot5:Room:R105:RoomCO2> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomCO2>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/DEG_C>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105:RoomCO2:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomCO2>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomCO2:Forecast:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z" .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105" .
+
+<urn:Pilot5:Room:R105:RoomHumidity> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHumidity>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomHumidity:Forecast:PropertyValue>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z" .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomTemperature:Forecast:PropertyValue>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z" .
+
+<urn:Pilot5:Room:R105:RoomPM2.5> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomPM2.5>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasValue> "22.2";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PERCENT_RH> .
+
+<urn:Pilot5:Room:R105:RoomPM2.5:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "22.2";
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/MicroGM-PER-M3>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomPM2.5> .
+
+<urn:Pilot5:Room:R105:RoomPM2.5:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomPM2.5:Forecast:PropertyValue>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomPM2.5> .

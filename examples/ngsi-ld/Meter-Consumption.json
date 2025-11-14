@@ -1,0 +1,217 @@
+[
+  {
+    "id": "urn:Pilot5:Storey:1",
+    "type": "bot:Storey",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "seas:Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "a4bdg:isLocatedInStorey": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Storey:1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:Zone:1",
+    "type": "bot:Zone",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Device:10601040325",
+    "type": "a4bdg:power_meter",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "10601040325"
+    },
+    "a4bdg:roomPlacement": {
+      "type": "Property",
+      "value": "indoors"
+    },
+    "a4bdg:isContainedInZone": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:Zone:1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy",
+    "type": "saref:PropertyOfInterest",
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomEnergy"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10601040325",
+    "type": "saref:Observation",
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:10601040325"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10601040325:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPower",
+    "type": "saref:PropertyOfInterest",
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomPower"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+
+  {
+    "id": "urn:Pilot5:Room:R105:RoomEnergy:Observation:Device:10601040325:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/KiloW-HR"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "3050.26"
+    },
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomEnergy"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPower:Observation:Device:10601040325",
+    "type": "saref:Observation",
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:10601040325"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPower:Observation:Device:10601040325:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPower"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomPower:Observation:Device:10601040325:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/W"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "4039.73"
+    },
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomPower"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  }
+]

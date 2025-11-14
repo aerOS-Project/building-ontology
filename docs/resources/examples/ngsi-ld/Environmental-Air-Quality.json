@@ -1,0 +1,143 @@
+[
+  {
+    "id": "urn:Pilot5:Storey:1",
+    "type": "bot:Storey",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "seas:Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "a4bdg:isLocatedInStorey": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Storey:1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:Zone:1",
+    "type": "bot:Zone",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Device:08:3A:F2:8C:B4:78",
+    "type": "a4bdg:air_quality",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "08:3A:F2:8C:B4:78"
+    },
+    "a4bdg:roomPlacement": {
+      "type": "Property",
+      "value": "indoors"
+    },
+    "a4bdg:isContainedInZone": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:Zone:1"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomAirQuality",
+    "type": "saref:PropertyOfInterest",
+    "saref:isPropertyOfInterestOf": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "saref:hasPropertyKind": {
+      "type": "Relationship",
+      "object": "a4bdg:RoomAirQuality"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08:3A:F2:8C:B4:78",
+    "type": "saref:Observation",
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:08:3A:F2:8C:B4:78"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08:3A:F2:8C:B4:78:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomAirQuality"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08:3A:F2:8C:B4:78:PropertyValue",
+    "type": "saref:PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "45.3"
+    },
+    "saref:isValueOfProperty": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:RoomAirQuality"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/",
+      "seas": "https://w3id.org/seas/"
+    }
+  }
+]

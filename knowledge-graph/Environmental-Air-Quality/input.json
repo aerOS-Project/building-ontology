@@ -1,0 +1,15 @@
+{
+  "site_id": "OTE-ACADEMY",
+  "building_id": "COSMOTE LABS",
+  "placement": "indoors",
+  "desk_no": "",
+  "municipality": "Marousi",
+  "zone_no": "1",
+  "room_id": "R105",
+  "floor_id": "1",
+  "device_id": "08:3A:F2:8C:B4:78",
+  "device_type": "air_quality",
+  "application_id": "AEROS",
+  "AirQ": 45.3,
+  "msg_timestamp": "2024-10-31T11:19:58"
+}

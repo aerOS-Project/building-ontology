@@ -1,0 +1,83 @@
+[
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot2",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "2"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R108_05"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot3",
+    "type": "olo:Slot",
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R204_02"
+    },
+    "olo:index": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot1",
+    "type": "olo:Slot",
+    "olo:index": {
+      "type": "Property",
+      "value": "1"
+    },
+    "olo:item": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Desk:R105_01"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001:RankedRecommendation",
+    "type": "rec:Recommendation",
+    "rec:recommender": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:RecommendationSystem"
+    },
+    "rec:ranked_recommendation_object": {
+      "type": "Relationship",
+      "object": [
+        "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot2",
+        "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot3",
+        "urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot1"
+      ]
+    },
+    "olo:length": {
+      "type": "Property",
+      "value": "3"
+    },
+    "@context": {
+      "olo": "http://purl.org/ontology/olo/core#",
+      "rec": "http://purl.org/ontology/rec/core#"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Employee:A1020001",
+    "type": "a4bdg:Employee",
+    "rec:recommendation": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Employee:A1020001:RankedRecommendation"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "rec": "http://purl.org/ontology/rec/core#"
+    }
+  }
+]

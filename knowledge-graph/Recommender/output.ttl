@@ -1,0 +1,20 @@
+<urn:Pilot5:Employee:A1020001> a <https://w3id.org/aerOS/building#Employee>;
+  <http://purl.org/ontology/rec/core#recommendation> <urn:Pilot5:Employee:A1020001:RankedRecommendation> .
+
+<urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:2> a <http://www.w3.org/ns/org#Slot>;
+  <http://www.w3.org/ns/org#index> "2";
+  <http://www.w3.org/ns/org#item> <urn:Pilot5:Desk:R108_05> .
+
+<urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:1> a <http://www.w3.org/ns/org#Slot>;
+  <http://www.w3.org/ns/org#item> <urn:Pilot5:Desk:R105_01>;
+  <http://www.w3.org/ns/org#index> "1" .
+
+<urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:3> a <http://www.w3.org/ns/org#Slot>;
+  <http://www.w3.org/ns/org#index> "3";
+  <http://www.w3.org/ns/org#item> <urn:Pilot5:Desk:R204_02> .
+
+<urn:Pilot5:Employee:A1020001:RankedRecommendation> a <http://purl.org/ontology/rec/core#Recommendation>;
+  <http://www.w3.org/ns/org#length> "3";
+  <http://purl.org/ontology/rec/core#recommender> <urn:Pilot5:RecommendationSystem>;
+  <http://purl.org/ontology/rec/core#ranked_recommendation_object> <urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:1>,
+    <urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:3>, <urn:Pilot5:Employee:A1020001:RankedRecommendation:Slot:2> .

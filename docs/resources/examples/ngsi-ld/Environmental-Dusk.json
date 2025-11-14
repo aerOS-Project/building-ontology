@@ -1,0 +1,345 @@
+[
+  {
+    "id": "urn:Pilot5:Room:R105:PM10Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "1.184728"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:HumidityObservation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomHumidity"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:HumidityObservation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:TemperatureObservation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:TemperatureObservation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomTemperature"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:HumidityObservation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/PERCENT_RH"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "55.2"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PM2.5Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+    },
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "2.693471"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:CO2Observation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:CO2Observation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomCO2"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:TemperatureObservation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "20.990109"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/DEG_C"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PM10Observation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomPM10"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:PM10Observation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PM2.5Observation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:PM2.5Observation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomPM2.5"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PressureObservation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:PressureObservation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomPressure"
+    },
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "https://w3id.org/seas/Room",
+    "bot:containsElement": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:hasPropertyValue": {
+      "type": "Relationship",
+      "object": [
+        "urn:Pilot5:Room:R105:HumidityObservation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:PM2.5Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:PM1Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:TemperatureObservation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:CO2Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:PM10Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+        "urn:Pilot5:Room:R105:PressureObservation:Device:SenseAir-CO2-12_12:PropertyValue"
+      ]
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "bot:containsZone": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:Zone:1"
+    },
+    "@context": {
+      "bot": "hhttps://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PM1Observation:Device:SenseAir-CO2-12_12",
+    "type": "https://saref.etsi.org/core/Observation",
+    "saref:hasResultTime": {
+      "type": "Property",
+      "value": "2024-10-31T11:19:58"
+    },
+    "saref:observes": {
+      "type": "Relationship",
+      "object": "https://w3id.org/aerOS/building#RoomPM1"
+    },
+    "saref:madeBy": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "saref:hasResult": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105:PM1Observation:Device:SenseAir-CO2-12_12:PropertyValue"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Storey:1",
+    "type": "bot:Storey",
+    "bot:hasSpace": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "@context": {
+      "bot": "hhttps://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:CO2Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "9.490408"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/PPM"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PM1Observation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "7.514563"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:Zone:1",
+    "type": "bot:Zone",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "1"
+    },
+    "bot:containsElement": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Device:SenseAir-CO2-12_12"
+    },
+    "@context": {
+      "bot": "hhttps://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Device:SenseAir-CO2-12_12",
+    "type": "a4bdg:DustSensor",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "SenseAir-CO2-12_12"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105:PressureObservation:Device:SenseAir-CO2-12_12:PropertyValue",
+    "type": "https://saref.etsi.org/core/PropertyValue",
+    "saref:hasValue": {
+      "type": "Property",
+      "value": "53.6"
+    },
+    "saref:isMeasuredIn": {
+      "type": "Relationship",
+      "object": "http://qudt.org/vocab/unit/HectoPA"
+    },
+    "@context": {
+      "saref": "https://saref.etsi.org/core/"
+    }
+  }
+]

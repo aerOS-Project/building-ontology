@@ -1,0 +1,16 @@
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105";
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1> .
+
+<urn:Pilot5:Device:10502070602> a <https://w3id.org/aerOS/building#smart_switch>;
+  <http://purl.org/dc/terms/identifier> "10502070602";
+  <https://saref.etsi.org/core/hasState> <a4bdg:openState>;
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1>;
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors" .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .

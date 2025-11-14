@@ -1,0 +1,491 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix carml: <http://carml.taxonic.com/carml/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix seas: <https://w3id.org/seas/> .
+@prefix a4bdg: <https://w3id.org/aerOS/building#> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix ex: <urn:Pilot5:TriplesMap:> .
+
+##################################
+### START Room ###
+
+ex:Room a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}" ;
+    rr:class seas:Room ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate dcterms:identifier ;
+    rr:objectMap [
+      rml:reference "room_id" ;
+    ] ;
+  ] ;
+.
+
+### END Room ###
+##################################
+
+##################################
+### START Room Humidity Property of Interest ###
+
+ex:RoomHumidity a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomHumidity ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Property of Interest ###
+##################################
+
+##################################
+### START Room Humidity Forecast ###
+
+ex:RoomHumidityForecast a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Forecast" ;
+    rr:class a4bdg:Forecast ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "datetime" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Forecast:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:forecasts ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity" ;
+    ] ;
+  ] ;
+.
+
+ex:RoomHumidityForecastPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity:Forecast:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "humi_pred_xgb" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PERCENT_RH ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomHumidity";
+    ] ;
+  ] ;
+.
+
+### END Room Humidity Forecast ###
+###################################
+
+##################################
+### START Room Temperature Property of Interest ###
+
+ex:RoomTemperature a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomTemperature ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Property of Interest ###
+##################################
+
+##################################
+### START Room Temperature Forecast ###
+
+ex:RoomTemperatureForecast a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Forecast" ;
+    rr:class a4bdg:Forecast ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "datetime" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Forecast:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:forecasts ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature" ;
+    ] ;
+  ] ;
+.
+
+ex:RoomTemperatureForecastPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature:Forecast:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "temp_pred_xgb" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:DEG_C ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomTemperature";
+    ] ;
+  ] ;
+.
+
+### END Room Temperature Forecast ###
+###################################
+
+##################################
+### START Room CO2 Property of Interest ###
+
+ex:RoomCO2 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO2" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomCO2 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room CO2 Property of Interest ###
+##################################
+
+##################################
+### START Room CO2 Forecast ###
+
+ex:RoomCO2Forecast a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO2:Forecast" ;
+    rr:class a4bdg:Forecast ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "datetime" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO2:Forecast:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:forecasts ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO2" ;
+    ] ;
+  ] ;
+.
+
+ex:RoomCO2ForecastPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomCO2:Forecast:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "co02_pred_xgb" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:PPM ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomCO2";
+    ] ;
+  ] ;
+.
+
+### END Room CO2 Forecast ###
+###################################
+
+##################################
+### START Room PM2.5 Property of Interest ###
+
+ex:RoomPM2.5 a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5" ;
+    rr:class seas:PropertyOfInterest ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasPropertyKind ;
+    rr:objectMap [
+      rr:constant a4bdg:RoomPM2.5 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isPropertyOfInterestOf ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}" ;
+    ] ;
+  ] ;
+.
+
+### END Room PM2.5 Property of Interest ###
+##################################
+
+
+##################################
+### START Room PM2.5 Forecast ###
+
+ex:RoomPM2.5Forecast a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:Forecast" ;
+    rr:class a4bdg:Forecast ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResultTime ;
+    rr:objectMap [
+      rml:reference "datetime" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasResult ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:Forecast:PropertyValue";
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate a4bdg:forecasts ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5" ;
+    ] ;
+  ] ;
+.
+
+ex:RoomPM2.5ForecastPropertyValue a rr:TriplesMap ;
+  rml:logicalSource [
+    rml:source [
+      a carml:Stream ;
+    ] ;
+    rml:referenceFormulation ql:JSONPath ;
+    rml:iterator "$" ;
+  ] ;
+
+  rr:subjectMap [
+    rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5:Forecast:PropertyValue" ;
+    rr:class saref:PropertyValue ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:hasValue ;
+    rr:objectMap [
+      rml:reference "pm25_pred_xgb" ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isMeasuredIn ;
+    rr:objectMap [
+      rr:constant unit:MicroGM-PER-M3 ;
+    ] ;
+  ] ;
+
+  rr:predicateObjectMap [
+    rr:predicate saref:isValueOfProperty ;
+    rr:objectMap [
+      rr:template "urn:Pilot5:Room:{room_id}:RoomPM2.5";
+    ] ;
+  ] ;
+.
+
+### END Room PM2.5 Forecast ###
+###################################

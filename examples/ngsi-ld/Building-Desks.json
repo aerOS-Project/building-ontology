@@ -1,0 +1,266 @@
+[
+  {
+    "id": "urn:Pilot5:Room:R106",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R106"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R204",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R204"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R512",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R512"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R108_07",
+    "type": "a4bdg:Desk",
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "true"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R108_07"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R108"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R303",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R303"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R105_02",
+    "type": "a4bdg:Desk",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105_02"
+    },
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "true"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R209_01",
+    "type": "a4bdg:Desk",
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "true"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R209_01"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R209"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R303_12",
+    "type": "a4bdg:Desk",
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "true"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R303_12"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R303"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R209",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R209"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R106_01",
+    "type": "a4bdg:Desk",
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "false"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R106_01"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R106"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R105_01",
+    "type": "a4bdg:Desk",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105_01"
+    },
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "true"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R105_06",
+    "type": "a4bdg:Desk",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105_06"
+    },
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "false"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R105"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R512_05",
+    "type": "a4bdg:Desk",
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "false"
+    },
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R512_05"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R512"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Desk:R204_02",
+    "type": "a4bdg:Desk",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R204_02"
+    },
+    "a4bdg:isAvailable": {
+      "type": "Property",
+      "value": "false"
+    },
+    "a4bdg:isContainedInRoom": {
+      "type": "Relationship",
+      "object": "urn:Pilot5:Room:R204"
+    },
+    "@context": {
+      "a4bdg": "https://w3id.org/aerOS/building#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R105",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R105"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  },
+  {
+    "id": "urn:Pilot5:Room:R108",
+    "type": "https://w3id.org/seas/Room",
+    "dcterms:identifier": {
+      "type": "Property",
+      "value": "R108"
+    },
+    "@context": {
+      "bot": "https://w3id.org/bot#",
+      "dcterms": "http://purl.org/dc/terms/"
+    }
+  }
+]

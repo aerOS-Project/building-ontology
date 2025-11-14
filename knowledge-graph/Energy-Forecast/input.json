@@ -1,0 +1,7 @@
+{
+  "room_id": "R105",
+  "room_volume": 22.2,
+  "datetime": "2023-09-25T07:35:00.126839437Z",
+  "occupancy": 5,
+  "enrg_cons_pred_xgb": 22.2
+}

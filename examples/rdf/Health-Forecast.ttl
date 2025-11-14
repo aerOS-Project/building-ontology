@@ -1,0 +1,15 @@
+<urn:Pilot5:Room:R105:RoomHealth> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHealth> .
+
+<urn:Pilot5:Room:R105:RoomHealth:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/hasValue> "22.2";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHealth> .
+
+<urn:Pilot5:Room:R105:RoomHealth:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomHealth:Forecast:PropertyValue>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomHealth>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z" .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105" .

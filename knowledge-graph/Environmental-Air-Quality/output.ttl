@@ -1,0 +1,31 @@
+<urn:Pilot5:Room:R105:RoomAirQuality> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomAirQuality>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105";
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1> .
+
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08%3a3A%3aF2%3a8C%3aB4%3a78:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomAirQuality>;
+  <https://saref.etsi.org/core/hasValue> "45.3" .
+
+<urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08%3a3A%3aF2%3a8C%3aB4%3a78>
+  a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomAirQuality>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:08%3a3A%3aF2%3a8C%3aB4%3a78>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomAirQuality:Observation:Device:08%3a3A%3aF2%3a8C%3aB4%3a78:PropertyValue> .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Device:08%3a3A%3aF2%3a8C%3aB4%3a78> a <https://w3id.org/aerOS/building#air_quality>;
+  <http://purl.org/dc/terms/identifier> "08:3A:F2:8C:B4:78";
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1>;
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors" .

@@ -1,0 +1,86 @@
+prefixes:
+  a4bdg: "https://w3id.org/aerOS/building#"
+  bot: "https://w3id.org/bot#"
+  dcterms: "http://purl.org/dc/terms/"
+  foaf: "http://xmlns.com/foaf/0.1/#"
+  grel: "http://users.ugent.be/~bjdmeest/function/grel.ttl#"
+  morph-kgc: "https://github.com/morph-kgc/morph-kgc/function/built-in.ttl#"
+  olo: "http://purl.org/ontology/olo/core#"
+  org: "http://www.w3.org/ns/org#"
+  rec: "http://purl.org/ontology/rec/core#"
+  seas: "https://w3id.org/seas/"
+  ex: "urn:Pilot5:"
+
+mappings:
+  desks:
+    sources:
+      table: DESKS
+      queryFormulation: sql2008
+    s: ex:Desk:$(Id)
+    po:
+      - [a, a4bdg:Desk]
+      - [dcterms:identifier, $(Id), xsd:string]
+      - p: a4bdg:isContainedInRoom
+        o:
+          - function: morph-kgc:concat
+            type: iri
+            parameters:
+              - parameter: grel:valueParam1
+                value: "ex:Room:"
+              - parameter: grel:valueParam2
+                value:
+                  function: grel:array_slice
+                  parameters:
+                    - [grel:param_a, $(Id)]
+                    - [grel:p_int_i_from, "0"]
+                    - parameter: grel:p_int_i_opt_to
+                      value:
+                        function: grel:string_indexOf
+                        parameters:
+                          - [grel:valueParameter, $(Id)]
+                          - [grel:string_sub, "_"]
+      - p: a4bdg:isAvailable
+        o:
+          - function: grel:controls_if
+            datatype: xsd:boolean
+            parameters:
+              - [grel:bool_b, "'1' == '$(Is_Available)'"]
+              - [grel:any_true, "true"]
+              - [grel:any_false, "false"]
+
+  rooms:
+    sources:
+      table: DESKS
+      queryFormulation: mysql
+    s:
+      - function: morph-kgc:concat
+        parameters:
+          - parameter: grel:valueParam1
+            value: "ex:Room:"
+          - parameter: grel:valueParam2
+            value:
+              function: grel:array_slice
+              parameters:
+                - [grel:param_a, $(Id)]
+                - [grel:p_int_i_from, "0"]
+                - parameter: grel:p_int_i_opt_to
+                  value:
+                    function: grel:string_indexOf
+                    parameters:
+                      - [grel:valueParameter, $(Id)]
+                      - [grel:string_sub, "_"]
+    po:
+      - [a, seas:Room]
+      - p: dcterms:identifier
+        o:
+          - function: grel:array_slice
+            datatype: xsd:string
+            parameters:
+              - [grel:param_a, $(Id)]
+              - [grel:p_int_i_from, "0"]
+              - parameter: grel:p_int_i_opt_to
+                value:
+                  function: grel:string_indexOf
+                  parameters:
+                    - [grel:valueParameter, $(Id)]
+                    - [grel:string_sub, "_"]

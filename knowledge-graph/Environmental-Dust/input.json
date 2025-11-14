@@ -1,0 +1,21 @@
+{
+  "site_id": "OTE-ACADEMY",
+  "building_id": "COSMOTE LABS",
+  "placement": "indoors",
+  "municipality": "Marousi",
+  "zone_no": "1",
+  "desk_no": "",
+  "room_id": "R105",
+  "floor_id": "1",
+  "device_id": "SenseAir-CO2-12_12",
+  "device_type": "environmental_dust",
+  "application_id": "AEROS",
+  "CO2_ppm": 9.490408,
+  "PM1_ug_m3": 7.514563,
+  "PM2_5_ug_m3": 2.693471,
+  "PM10_ug_m3": 1.184728,
+  "bme_temp": 20.990109,
+  "bme_humi": 55.2,
+  "bme_pressure": 53.6,
+  "msg_timestamp": "2024-10-31T11:19:58"
+}

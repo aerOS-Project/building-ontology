@@ -1,0 +1,16 @@
+<urn:Pilot5:Room:R105:RoomEnergy> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomEnergy> ;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Room:R105:RoomEnergy:Forecast:PropertyValue> a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/KiloW-HR>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomEnergy>;
+  <https://saref.etsi.org/core/hasValue> "22.2" .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105" .
+
+<urn:Pilot5:Room:R105:RoomEnergy:Forecast> a <https://w3id.org/aerOS/building#Forecast>;
+  <https://saref.etsi.org/core/hasResultTime> "2023-09-25T07:35:00.126839437Z";
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomEnergy:Forecast:PropertyValue>;
+  <https://w3id.org/aerOS/building#forecasts> <urn:Pilot5:Room:R105:RoomEnergy> .

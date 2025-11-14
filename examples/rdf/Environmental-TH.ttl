@@ -1,0 +1,47 @@
+<urn:Pilot5:Device:10504062801> a <https://w3id.org/aerOS/building#environmental_nop>;
+  <http://purl.org/dc/terms/identifier> "10504062801";
+  <https://w3id.org/aerOS/building#roomPlacement> "indoors";
+  <https://w3id.org/aerOS/building#isContainedInZone> <urn:Pilot5:Room:R105:Zone:1> .
+
+<urn:Pilot5:Room:R105:RoomHumidity> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomHumidity> .
+
+<urn:Pilot5:Room:R105:RoomTemperature> a <https://w3id.org/seas/PropertyOfInterest>;
+  <https://saref.etsi.org/core/isPropertyOfInterestOf> <urn:Pilot5:Room:R105>;
+  <https://saref.etsi.org/core/hasPropertyKind> <https://w3id.org/aerOS/building#RoomTemperature> .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:10504062801> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomTemperature>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:10504062801:PropertyValue>;
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:10504062801>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58" .
+
+<urn:Pilot5:Room:R105:RoomTemperature:Observation:Device:10504062801:PropertyValue>
+  a <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/DEG_C>;
+  <https://saref.etsi.org/core/hasValue> "25.2";
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomTemperature> .
+
+<urn:Pilot5:Room:R105> a <https://w3id.org/seas/Room>;
+  <http://purl.org/dc/terms/identifier> "R105";
+  <https://saref.etsi.org/core/isLocatedInStorey> <urn:Pilot5:Storey:1> .
+
+<urn:Pilot5:Room:R105:Zone:1> a <https://w3id.org/bot#Zone>;
+  <http://purl.org/dc/terms/identifier> "1";
+  <https://w3id.org/aerOS/building#isContainedInRoom> <urn:Pilot5:Room:R105> .
+
+<urn:Pilot5:Storey:1> a <https://w3id.org/bot#Storey>;
+  <http://purl.org/dc/terms/identifier> "1" .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:10504062801> a <https://saref.etsi.org/core/Observation>;
+  <https://saref.etsi.org/core/observes> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasResult> <urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:10504062801:PropertyValue>;
+  <https://saref.etsi.org/core/hasResultTime> "2024-10-31T11:19:58";
+  <https://saref.etsi.org/core/madeBy> <urn:Pilot5:Device:10504062801> .
+
+<urn:Pilot5:Room:R105:RoomHumidity:Observation:Device:10504062801:PropertyValue> a
+    <https://saref.etsi.org/core/PropertyValue>;
+  <https://saref.etsi.org/core/isMeasuredIn> <http://qudt.org/vocab/unit/PERCENT_RH>;
+  <https://saref.etsi.org/core/isValueOfProperty> <urn:Pilot5:Room:R105:RoomHumidity>;
+  <https://saref.etsi.org/core/hasValue> "53.6" .

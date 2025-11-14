@@ -1,0 +1,54 @@
+Id,Category,Requirement
+BDG-1,Inventory,Which room is the desk located in? R105
+BDG-2,Inventory,What is the identifier of the desk? R105_01
+BDG-3,Inventory,Is the desk free/available? True
+BDG-4,Inventory,What is the identifier of the room? R105
+BDG-5,Inventory,"Which rooms are part of the building? R108, R204, R105"
+BDG-6,Employee,What is the identifier of employee X? A1020001
+BDG-7,Employee,Which employee is present the building? EmployeeA1020001
+BDG-8,Employee,An employee is a person that works for an organization
+BDG-9,Recommendations,An employee rates the recommendation system with an integer number between 0 and 10
+BDG-10,Recommendations,A recommendation system recommends an employee an ordered list of three desks
+BDG-11,Preferences,An employee provides an ordered list of three preferred desks
+,Environment,A sensor belongs to a project
+,Inventory,A building is located in a site
+,Inventory,A sensor can be placed on a desk
+,Inventory,A room is divided into virtual zones
+,Inventory,A building consists of floors
+,Inventory,A room is part of a floor
+,Inventory,A sensor is placed within a virtual zone
+,Environment,A sensor is a device that makes measurements
+,Environment,A sensor is placed either in an indoor or outdoor room
+,Inventory,A site is located in a municipality
+,Environment,A sensor has a unique identifier
+,Inventory,A building has a unique identifier
+,Environmental-THP,A THP sensor is a kind of sensor that can measure multiple properties
+,Environmental-THP,A THP sensor  measures the room temperature in Celsius degrees
+,Environmental-THP,A THP sensor  measures the room humidity as a percentage
+,Environmental-THP,A THP sensor  measures the room pressure in HPa
+,Environmental-Gas,A THP sensor is a kind of sensor that can measure multiple properties
+,Environmental-Gas,A gas sensor measures the acetone present in the air of a room. The value observation is measured as a percentage
+,Environmental-Gas,A gas sensor measures the alcohol present in the air of a room. The value observation is measured as a percentage
+,Environmental-Gas,A gas sensor measures the co2 present in the air of a room. The value observation is measured as a percentage
+,Environmental-Gas,A gas sensor measures the toluene present in the air of a room. The value observation is measured as a percentage
+,Environmental-Gas,A gas sensor measures the ammonium present in the air of a room. The value observation is measured as a percentage
+,Environmental-Gas,A gas sensor measures the room temperature in Celsius degrees
+,Environmental-Gas,A gas sensor measures the room humidity as a percentage
+,Environmental-Dust,A dust sensor measures particulate matter of 1 microns in the air of a room. The observation is measured in μg/m3
+,Environmental-Dust,A dust sensor measures particulate matter of 2.5 microns in the air of a room. The observation is measured in μg/m3
+,Environmental-Dust,A dust sensor measures particulate matter of 5 microns in the air of a room. The observation is measured in μg/m3
+,Environmental-Dust,A dust sensor measures the room temperature in Celsius degrees
+,Environmental-Dust,A dust sensor measures the room humidity as a percentage
+,Environmental-Dust,A dust sensor measures the room pressure in HPa
+,Environmental-TH,An air quality sensor is a kind of sensor
+,Environmental-Air-Quality,An air quality sensor measures the air quality of a room based on the air quality index (AQI)
+,Environmental-TH,A TH sensor is a kind of sensor that can measure multiple properties
+,Environmental-TH,An TH sensor  measures the room temperature in Celsius degrees
+,Environmental-TH,An TH sensor  measures the room humidity as a percentage
+,Energy-Forecast,The Forecasting service predicts the energy consumption of a given room. The prediction is provided in kWh
+,Health-Forecast,The Forecasting service predicts the health score of a given room
+,Environment-Forecast,The Forecasting service predicts the room temperature in Celsius degrees
+,Environment-Forecast,The Forecasting service predicts the room humidity as a percentage
+,Environment-Forecast,The Forecasting service predicts the co2 present in the air of a room. The value prediction is measured as a percentage
+,Environment-Forecast,The Forecasting service predicts particulate matter of 2.5 microns in the air of a room. The prediction is measured in μg/m3
+,States, Is the device active? True
