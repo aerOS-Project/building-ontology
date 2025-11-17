@@ -6,7 +6,7 @@
 <https://w3id.org/aerOS/building> <http://purl.org/dc/terms/description> "\n                                    Ontology that defines the conceptual model for the Pilot 5 - Smart Building use case\n                                    "@en .
 <https://w3id.org/aerOS/building> <http://purl.org/dc/terms/license> <http://purl.org/NET/rdflicense/APACHE2.0> .
 <https://w3id.org/aerOS/building> <http://purl.org/dc/terms/modified> "2025-05-13"^^<http://www.w3.org/2001/XMLSchema#date> .
-<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/source> <https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology> .
+<https://w3id.org/aerOS/building> <http://purl.org/dc/terms/source> <https://github.com/aerOS-Project/building-ontology> .
 <https://w3id.org/aerOS/building> <http://purl.org/dc/terms/title> "aerOS Building ontology" .
 <https://w3id.org/aerOS/building> <http://purl.org/vocab/vann/preferredNamespacePrefix> "a4bdg" .
 <https://w3id.org/aerOS/building> <http://purl.org/vocab/vann/preferredNamespaceUri> <https://w3id.org/aerOS/building#> .

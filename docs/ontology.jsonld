@@ -385,7 +385,7 @@
     "@value" : "2025-05-13"
   } ],
   "http://purl.org/dc/terms/source" : [ {
-    "@id" : "https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology"
+    "@id" : "https://github.com/aerOS-Project/building-ontology"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@value" : "aerOS Building ontology"

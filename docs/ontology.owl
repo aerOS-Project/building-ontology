@@ -19,7 +19,7 @@
                                     </terms:description>
         <terms:license rdf:resource="http://purl.org/NET/rdflicense/APACHE2.0"/>
         <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2025-05-13</terms:modified>
-        <terms:source rdf:resource="https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology"/>
+        <terms:source rdf:resource="https://github.com/aerOS-Project/building-ontology"/>
         <terms:title>aerOS Building ontology</terms:title>
         <vann:preferredNamespacePrefix>a4bdg</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri rdf:resource="https://w3id.org/aerOS/building#"/>

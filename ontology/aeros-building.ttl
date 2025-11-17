@@ -26,7 +26,7 @@
                                     """@en ;
                                    dcterms:license <http://purl.org/NET/rdflicense/APACHE2.0> ;
                                    dcterms:modified "2025-05-13"^^xsd:date ;
-                                   dcterms:source <https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology> ;
+                                   dcterms:source <https://github.com/aerOS-Project/building-ontology> ;
                                    dcterms:title "aerOS Building ontology" ;
                                    vann:preferredNamespacePrefix "a4bdg" ;
                                    vann:preferredNamespaceUri a4bdg: ;

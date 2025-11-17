@@ -69,7 +69,7 @@
       "source" : [ {
         "identifier" : "source",
         "language" : "undefined",
-        "value" : "https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology",
+        "value" : "https://github.com/aerOS-Project/building-ontology",
         "type" : "iri"
       } ],
       "title" : [ {

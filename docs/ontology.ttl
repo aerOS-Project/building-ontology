@@ -16,7 +16,7 @@
                                     """@en ;
                                    <http://purl.org/dc/terms/license> <http://purl.org/NET/rdflicense/APACHE2.0> ;
                                    <http://purl.org/dc/terms/modified> "2025-05-13"^^xsd:date ;
-                                   <http://purl.org/dc/terms/source> <https://gitlab.aeros-project.eu/wp4/t4.1/pilot-5-building-ontology> ;
+                                   <http://purl.org/dc/terms/source> <https://github.com/aerOS-Project/building-ontology> ;
                                    <http://purl.org/dc/terms/title> "aerOS Building ontology" ;
                                    <http://purl.org/vocab/vann/preferredNamespacePrefix> "a4bdg" ;
                                    <http://purl.org/vocab/vann/preferredNamespaceUri> : ;
